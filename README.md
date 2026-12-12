@@ -262,11 +262,11 @@ If the website uses root-relative paths, configure the local base path or Apache
 
 The system supports three main user roles: Guest, Home Owner and Administrator.
 
-| Role | Account | Main Functions |
-|---|---|---|
-| Guest | Megumi | Search accommodations, make reservations, manage bookings, submit reviews and save favourites. |
-| Home Owner | Sion | Manage accommodations, reservations, promotions, sales performance and guest feedback. |
-| Administrator | Demo administrator | Review verification submissions and manage approvals. |
+| Role | Account | Email | Password | Main Functions |
+|---|---|---|---|---|
+| Guest | Sakuya | sfujinaga40@gmail.com | fujinaga1118 |Search accommodations, make reservations, manage bookings, submit reviews and save favourites. |
+| Home Owner | Sion | sion52120@gmail.com | Sion_wish511 | Manage accommodations, reservations, promotions, sales performance and guest feedback. |
+| Administrator | administrator | admin@example.com | Admin111~ | Review verification submissions and manage approvals. |
 
 These are demonstration roles. The available accounts depend on the SQL data imported, and any demo credentials should be shared separately. Use the **Admin** link on the login page for the administrator account.
 
