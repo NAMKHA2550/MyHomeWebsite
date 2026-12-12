@@ -1,0 +1,8 @@
+<section class="panel"><h2>Important information</h2><div class="grid">
+<?php foreach(['checkin_time'=>'Check-in time','checkout_time'=>'Check-out time'] as $key=>$label):?><div class="field"><label><?=esc($label)?><input type="time" name="<?=$key?>" value="<?=esc(substr($facts[$key]?:($key==='checkin_time'?'15:00':'12:00'),0,5))?>"></label></div><?php endforeach;?></div>
+<h3>Accepted payment methods</h3><div class="tags mh-payments">
+<?php $accepted=explode(', ',(string)$facts['payment_methods']);foreach(['Visa','Mastercard','DuitNow QR','Touch n Go eWallet','Online Banking'] as $method):?><label class="tag facility-choice"><input type="checkbox" name="accepted_payment_methods[]" value="<?=esc($method)?>" <?=in_array($method,$accepted,true)?'checked':''?>><?=esc($method)?></label><?php endforeach;?></div>
+<label class="tag facility-choice"><input type="checkbox" name="installments" id="allowInstallments" <?=$terms['installments']?'checked':''?>> Allow instalment payments</label>
+<div id="installmentOptions" class="grid"><div class="field"><label>Number of instalments<input type="number" name="installment_count" min="2" max="36" value="<?=(int)$terms['installment_count']?>"></label></div><div class="field"><label>Instalment arrangement details<textarea name="payment_notes" maxlength="1000"><?=esc($terms['payment_notes'])?></textarea></label></div></div>
+<input type="hidden" name="installment_card" value="credit">
+<div class="field"><label>Free cancellation notice (hours before check-in)<input type="number" name="cancellation_hours" min="0" max="8760" value="<?=esc($_POST['cancellation_hours']??$a['cancellation_hours']??0)?>"></label><small>Set 0 for no free cancellation.</small></div></section>
