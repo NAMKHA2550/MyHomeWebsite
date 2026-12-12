@@ -1,0 +1,43 @@
+<?php
+// Place this file in the MyHomeWebsite root folder.
+$logo = 'assets/images/myhome-mark.svg';
+$background = 'assets/mount-kinabalu.png';
+?>
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Privacy Statement | MyHome</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Inter:wght@400;500;600;700&display=swap">
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;min-height:100vh;font:14px/1.65 Inter,Arial,sans-serif;color:#172b40;background:linear-gradient(rgba(10,25,44,.25),rgba(10,25,44,.25)),url('<?= htmlspecialchars($background, ENT_QUOTES) ?>') center/cover fixed no-repeat;background-color:#526e89}header{position:sticky;top:12px;z-index:10;width:94%;margin:16px auto;display:flex;align-items:center;justify-content:space-between;padding:14px 4%;border:1px solid #ffffff55;border-radius:26px;background:rgba(20,34,53,.82);backdrop-filter:blur(18px)}.brand{display:flex;align-items:center;gap:8px;color:white;text-decoration:none;font:700 22px Fraunces,Georgia,serif}.brand img{width:32px;height:32px;object-fit:contain}.back{border:1px solid #ffffff66;border-radius:30px;padding:8px 19px;color:white;text-decoration:none;font-size:13px;background:#ffffff12}main{width:min(92%,1250px);margin:22px auto 48px;padding:24px;border:1px solid #ffffff88;border-radius:30px;background:rgba(220,235,247,.34);backdrop-filter:blur(18px)}.eyebrow{font-size:11px;letter-spacing:2px}h1{font:600 26px Fraunces,Georgia,serif;margin:5px 0}.subtitle{margin:0 0 20px}.layout{display:grid;grid-template-columns:265px minmax(0,1fr);gap:22px;align-items:start}nav{position:sticky;top:105px;max-height:calc(100vh - 125px);overflow:auto;border-radius:20px;background:rgba(30,48,70,.78);color:white;padding:22px}nav strong{display:block;margin-bottom:12px}nav a{display:flex;gap:10px;align-items:baseline;color:white;text-decoration:none;padding:7px 10px;border-radius:9px;font-size:12px;line-height:1.45}nav a span{color:#cbd9e6}nav a:hover,nav a.active{background:#ffffff35}article{background:rgba(250,253,255,.92);border:1px solid #fff;border-radius:22px;padding:26px 32px;color:#394858}article>p{margin:0 0 10px}section{padding:20px 0;border-bottom:1px solid #d4dbe2;scroll-margin-top:110px}section h2{font:600 18px Fraunces,Georgia,serif;color:#23354a;margin:0 0 8px;display:flex;align-items:baseline;gap:10px}section h2 span{font:500 13px Inter,Arial,sans-serif;color:#647586}section p{margin:0}article a{color:#172b40}.updated{font-size:12px;color:#647586;margin-top:20px}a:focus-visible{outline:2px solid #f18b56;outline-offset:3px}@media(max-width:760px){header{padding:12px}main{padding:18px}.layout{grid-template-columns:1fr}nav{position:static;max-height:none}article{padding:20px}.brand{font-size:21px}.back{padding:7px 10px}body{background-attachment:scroll}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<header><a class="brand" href="index.php"><img src="<?= htmlspecialchars($logo, ENT_QUOTES) ?>" alt="">MyHome</a><a class="back" href="index.php">← Back to Home</a></header>
+<main><div class="eyebrow">MYHOME · GUEST INFORMATION</div><h1>Privacy Statement</h1><p class="subtitle">Your privacy matters. Learn how we collect, use and manage your personal information.</p><div class="layout"><nav aria-label="Contents"><strong>Contents</strong>
+<a href="#section-1" class="active"><span>01</span>Introduction</a>
+<a href="#section-2"><span>02</span>Personal Information We Collect</a>
+<a href="#section-3"><span>03</span>How We Use Your Information</a>
+<a href="#section-4"><span>04</span>Booking and Payment Information</a>
+<a href="#section-5"><span>05</span>Information Sharing</a>
+<a href="#section-6"><span>06</span>Data Security</a>
+<a href="#section-7"><span>07</span>Cookies and Sessions</a>
+<a href="#section-8"><span>08</span>AI Assistant (Hom)</a>
+<a href="#section-9"><span>09</span>Data Retention</a>
+<a href="#section-10"><span>10</span>Your Privacy Rights</a>
+<a href="#section-11"><span>11</span>Changes to Privacy Statement</a>
+<a href="#section-12"><span>12</span>Contact Us</a></nav><article><p>Welcome to MyHome. Please read this statement to understand how your personal information is handled.</p>
+<section id="section-1"><h2><span>01</span>Introduction</h2><p>This Privacy Statement explains how MyHome handles personal information when Guests and Property Owners use our accommodation booking platform in Sabah, Malaysia.</p></section>
+<section id="section-2"><h2><span>02</span>Personal Information We Collect</h2><p>We may collect names, email addresses, telephone numbers, dates of birth, gender, profile photos, identity verification details, booking records and information provided by Property Owners about their businesses and accommodations.</p></section>
+<section id="section-3"><h2><span>03</span>How We Use Your Information</h2><p>We use information to manage accounts, verify identities, manage reservations, communicate with users, administer discounts, support reviews and improve the platform. Required information is needed to provide the relevant service; optional preferences may be left blank where supported.</p></section>
+<section id="section-4"><h2><span>04</span>Booking and Payment Information</h2><p>MyHome records booking dates, amounts, selected payment methods, security deposits and refund status. Payments and refunds are simulated for this academic demonstration. Do not enter real card credentials or banking passwords.</p></section>
+<section id="section-5"><h2><span>05</span>Information Sharing</h2><p>Relevant booking and contact information may be shared with the Property Owner to manage a reservation. Reviews, ratings and owner replies may be visible to other users. Information may also be disclosed when required by applicable law.</p></section>
+<section id="section-6"><h2><span>06</span>Data Security</h2><p>MyHome aims to limit access to personal information to authorised users. Keep your password confidential and report suspected unauthorised access. No system can guarantee absolute security.</p></section>
+<section id="section-7"><h2><span>07</span>Cookies and Sessions</h2><p>MyHome uses sessions and may use cookies or browser storage to maintain login status and remember preferences. Disabling these features may affect website functionality.</p></section>
+<section id="section-8"><h2><span>08</span>AI Assistant (Hom)</h2><p>Hom uses information you provide, such as destination, travel dates, budget, guest count and preferences, to suggest stays and travel plans. Saved plans may be associated with your account. Avoid sharing sensitive identity or banking information in chat.</p></section>
+<section id="section-9"><h2><span>09</span>Data Retention</h2><p>Account and booking information may be retained as needed for platform operations, record keeping and applicable obligations. A fixed retention period has not been established for this demonstration.</p></section>
+<section id="section-10"><h2><span>10</span>Your Privacy Rights</h2><p>You may request access to or correction of your personal information, withdrawal of consent where applicable, or deletion subject to applicable obligations. MyHome aims to handle personal information in accordance with applicable Malaysian privacy requirements, including the Personal Data Protection Act 2010 where applicable.</p></section>
+<section id="section-11"><h2><span>11</span>Changes to Privacy Statement</h2><p>This statement may be revised when the platform or its data handling practices change. The updated statement will be published on this page.</p></section>
+<section id="section-12"><h2><span>12</span>Contact Us</h2><p>For privacy questions or requests, use the contact information provided on the MyHome homepage.</p><p><a href="index.php#contact">Contact MyHome</a></p></section><div class="updated">Last updated: 1 December 2026</div></article></div></main>
+<script>
+const links = [...document.querySelectorAll('nav a')];
+function activate(id){links.forEach(a=>{const active=a.hash===id;a.classList.toggle('active',active);if(active)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current');});}
+links.forEach(a=>a.addEventListener('click',()=>activate(a.hash)));
+window.addEventListener('scroll',()=>{let current='#section-1';document.querySelectorAll('article section').forEach(s=>{if(s.getBoundingClientRect().top<=125)current='#'+s.id;});if(window.innerHeight+window.scrollY>=document.documentElement.scrollHeight-5)current='#section-12';activate(current);},{passive:true});
+</script></body></html>
