@@ -1,0 +1,34 @@
+/* Visual-only auth skin. All original PHP forms, names and actions remain intact. */
+body{background:linear-gradient(120deg,rgba(10,22,41,.35),rgba(65,71,89,.36)),url('../images/main-page.jpeg') center/cover fixed!important;color:#fff!important;min-height:100vh}
+.header{position:relative!important;z-index:3;height:82px!important;background:transparent!important;border:0!important;box-shadow:none!important;padding:16px clamp(20px,4vw,62px)!important}
+.header .brand{display:flex;align-items:center;gap:9px;color:white!important;font-size:23px!important}
+.header .brand img{width:38px;height:38px}
+.header .nav{display:flex;gap:28px;align-items:center;justify-content:center;border:1px solid #ffffff48;border-radius:60px;background:#ffffff27;backdrop-filter:blur(16px);padding:14px 29px;color:#fff!important}
+.header .nav a{color:#fff!important;font-size:13px}
+.header .outline{border:1px solid #ffffff70!important;border-radius:40px!important;background:#ffffff20!important;color:#fff!important}
+.page,.registration-page{display:flex!important;justify-content:center!important;align-items:flex-start!important;max-width:none!important;min-height:calc(100vh - 82px)!important;padding:26px 20px 65px!important;margin:0!important;gap:0!important}
+.page .photo,.registration-page .photo{display:none!important}
+.page .form-wrap,.registration-page .form-wrap{width:min(100%,480px)!important;max-width:480px!important;margin:0 auto!important;padding:31px 35px!important;background:rgba(212,219,229,.25)!important;border:1px solid #ffffff75!important;border-radius:26px!important;box-shadow:0 24px 85px #061a3040!important;backdrop-filter:blur(25px) saturate(115%)!important;-webkit-backdrop-filter:blur(25px)!important;color:white!important}
+.form-wrap h2{font-size:clamp(30px,3.2vw,43px)!important;line-height:1.15!important;color:#fff!important;margin:8px 0 10px!important}
+.form-wrap .eyebrow{font-size:11px!important;font-weight:800!important;letter-spacing:2px!important;color:#f7f8fc!important}
+.form-wrap .subtitle{color:#f4f6fb!important;font-size:13px!important;line-height:1.6!important;margin-bottom:22px!important}
+.form-wrap .field label,.form-wrap label{color:#fff!important;font-size:12px!important;font-weight:700!important}
+.form-wrap .field input,.form-wrap .field select,.form-wrap .password-box input{background:#ffffff30!important;border:1px solid #ffffff70!important;color:#fff!important;border-radius:12px!important;min-height:45px!important;box-shadow:none!important}
+.form-wrap input::placeholder{color:#e9edf4!important;opacity:.85!important}
+.form-wrap .btn{background:#fff!important;color:#101c31!important;border:0!important;border-radius:40px!important;min-height:49px!important;font-weight:800!important}
+.form-wrap .bottom,.form-wrap .divider,.form-wrap .hint{color:#f4f5f9!important}
+.form-wrap .bottom a,.form-wrap .roles a{color:white!important}
+.form-wrap .roles a,.form-wrap .role-select span{background:#ffffff28!important;border:1px solid #ffffff77!important;border-radius:30px!important;color:white!important}
+.form-wrap .role-select input:checked+span{background:#ffffff65!important;border-color:#fff!important}
+.form-wrap .toggle{color:white!important}
+.form-wrap .error{color:#17213b!important;background:#fff0f0!important}
+.form-wrap .success{color:#15223a!important;background:#f4fff9!important}
+@media(max-width:650px){.header{padding:12px 16px!important}.header .nav{display:none!important}.page .form-wrap,.registration-page .form-wrap{padding:25px 20px!important}.page,.registration-page{padding:16px 12px 40px!important}}
+
+@media(min-width:760px){.page,.registration-page{align-items:center!important;padding:24px 24px 48px!important;min-height:calc(100vh - 82px)!important}.page .form-wrap,.registration-page .form-wrap{width:min(100%,620px)!important;max-width:620px!important;padding:35px 45px!important}}
+/* 6.3: center login and registration on desktop */
+@media(min-width:681px){
+.page,.registration-page{display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:center!important;width:100%!important;max-width:none!important;margin:0 auto!important;min-height:calc(100vh - 82px)!important;padding:30px 22px 55px!important}
+.page .form-wrap,.registration-page .form-wrap{flex:none!important;position:relative!important;left:auto!important;right:auto!important;transform:none!important;width:min(620px,100%)!important;max-width:620px!important;margin:0 auto!important}
+}
+@media(max-width:680px){.page,.registration-page{align-items:center!important}.page .form-wrap,.registration-page .form-wrap{margin-inline:auto!important}}

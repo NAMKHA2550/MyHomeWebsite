@@ -1,0 +1,110 @@
+.account-page .owner-record-status {
+    display: inline-block;
+    background: var(--status-bg, #e8edf2);
+    color: var(--status-ink, #3c4a5b);
+    font-weight: 700;
+}
+
+.owner-record-status[data-status="confirmed"] {
+    --status-bg: #dceafe;
+    --status-ink: #194b83;
+}
+
+.owner-record-status:is([data-status="completed"], [data-status="successful"]) {
+    --status-bg: #d8f0e3;
+    --status-ink: #17553c;
+}
+
+.owner-record-status[data-status="pending"] {
+    --status-bg: #fff0c7;
+    --status-ink: #714906;
+}
+
+.owner-record-status:is([data-status="cancelled"], [data-status="canceled"], [data-status="failed"]) {
+    --status-bg: #fbe1e4;
+    --status-ink: #8b2638;
+}
+
+.owner-record-status[data-status="refunded"] {
+    --status-bg: #ece3fb;
+    --status-ink: #583787;
+}
+
+.owner-record-note {
+    display: block;
+    margin-top: 5px;
+}
+
+.owner-record-status[data-status="awaiting payment"] {
+    --status-bg: #e8edf2;
+    --status-ink: #3c4a5b;
+}
+
+.account-page .owner-reservation-table .reservation-date,
+.account-page .owner-reservation-table .reservation-amount {
+    white-space: nowrap;
+}
+
+.account-page .owner-reservation-table .reservation-amount {
+    text-align: left;
+}
+
+.account-page .owner-reservation-table .owner-record-note {
+    display: block;
+    font-size: .82em;
+    line-height: 1.4;
+}
+
+html body.account-body .account-page .owner-reservation-table a.reservation-details {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: #29394f !important;
+    border: 1px solid #29394f !important;
+    color: #fff !important;
+    padding: 8px 13px;
+    white-space: nowrap;
+}
+
+html body.account-body .account-page .owner-reservation-table a.reservation-details:is(:hover, :focus-visible) {
+    background: #40536b !important;
+    border-color: #40536b !important;
+}
+
+.owner-reservation-panel .owner-reservation-search {
+    margin-bottom: 16px;
+}
+
+.account-page .owner-reservation-panel > h3 {
+    margin: 0 0 12px;
+}
+
+.owner-reservation-panel .owner-reservation-filters {
+    display: inline-flex;
+    flex-wrap: wrap;
+    gap: 4px;
+    box-sizing: border-box;
+    max-width: 100%;
+    margin: 0 0 16px;
+    padding: 5px;
+    border: 1px solid #d6e0ea;
+    border-radius: 24px;
+    background: #e6edf5;
+}
+
+.account-page .owner-reservation-filters a {
+    padding: 8px clamp(12px, 1.35vw, 24px);
+    border-radius: 999px;
+    color: #29394f;
+    font: 700 .95rem/1.4 Fraunces, Georgia, serif;
+    text-decoration: none;
+}
+
+.account-page .owner-reservation-filters a:hover {
+    background: #dce6f1;
+}
+
+.account-page .owner-reservation-filters a[aria-current="page"] {
+    background: #29394f;
+    color: #fff;
+}

@@ -1,0 +1,14 @@
+/* Approved visual-only theme: no layout or behaviour changes. */
+:root{--mh-glass:linear-gradient(135deg,rgba(255,255,255,.20),rgba(255,255,255,.09)),rgba(15,30,49,.40);--mh-nav-glass:rgba(10,35,66,.32);--mh-glass-border:rgba(255,255,255,.38);}
+
+body:has(.page .form-wrap){background:linear-gradient(90deg,rgba(8,23,43,.20),rgba(8,23,43,.05)),url('../assets/approved-kinabalu-summit.png') center/cover fixed!important;}
+body:has(.page .form-wrap) .header{background:var(--mh-nav-glass)!important;border-radius:999px;box-shadow:inset 0 0 0 1px var(--mh-glass-border)!important;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);}
+body:has(.page .form-wrap) .header .nav{background:rgba(255,255,255,.09)!important;border-color:rgba(255,255,255,.20)!important;}
+body:has(.page .form-wrap) .page .form-wrap{background:var(--mh-glass)!important;border-color:var(--mh-glass-border)!important;backdrop-filter:blur(22px)!important;-webkit-backdrop-filter:blur(22px)!important;color:white!important;}
+body:has(.page .form-wrap) .form-wrap .field input:not([type=file]),body:has(.page .form-wrap) .form-wrap .field select,body:has(.page .form-wrap) .form-wrap .field select#gender,body:has(.page .form-wrap) .form-wrap .date-trigger,body:has(.page .form-wrap) .form-wrap .avatar-control,body:has(.page .form-wrap) .form-wrap .mh-rounded-trigger,body:has(.page .form-wrap) .form-wrap .mh-select-trigger{background:rgba(255,255,255,.19)!important;color:white!important;border-color:var(--mh-glass-border)!important;}
+body:has(.page .form-wrap) .form-wrap .field select option{background:#fff!important;color:#29394F!important;}
+body:has(.page .form-wrap) .form-wrap .hint{color:#fff!important;}
+body:has(.page .form-wrap) .photo-copy h1,body:has(.page .form-wrap) .photo-copy p,body:has(.page .form-wrap) .photo-copy .eyebrow{text-shadow:0 2px 8px rgba(0,15,35,.65)!important;}
+
+body:has(.page .form-wrap) .header{background:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;}
+body:has(.page .form-wrap) .header .nav{background:rgba(255,255,255,.16)!important;border-color:rgba(255,255,255,.32)!important;}

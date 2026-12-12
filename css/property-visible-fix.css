@@ -1,0 +1,18 @@
+/* Loaded last; actual accommodation.php page only */
+.property-body{background:#f3f3f3!important;color:#29394F!important}
+.property-body .property-nav{background:#f3f3f3!important;border-bottom:1px solid #e5e5e5!important;color:#29394F!important}
+.property-body .property-nav .detail-brand{background:transparent!important;color:#29394F!important}
+.property-body .property-main{max-width:1360px!important;padding-top:26px!important}
+.property-body .property-title{margin-bottom:20px!important}
+.property-body .property-title h1{font-family:Georgia,serif;font-size:clamp(32px,3vw,46px)!important}
+.property-body .property-title p{display:flex!important;flex-wrap:wrap;gap:8px!important}
+.property-body .property-title .rating-link{margin-left:0!important;display:inline-flex!important}
+.property-body .property-hero{height:clamp(440px,53vw,650px)!important;border-radius:22px!important}
+.property-body .property-hero .tour-link{right:20px!important;bottom:20px!important;z-index:4!important;background:rgba(255,255,255,.94)!important;color:#29394F!important;border-radius:15px!important;padding:9px 13px!important;text-shadow:none!important;box-shadow:0 3px 15px #0003!important}
+.property-body .photo-thumbnails{gap:12px!important;margin-top:14px!important;padding-bottom:5px}
+.property-body .photo-thumbnails button{border-radius:14px!important;overflow:hidden!important}
+.property-body .photo-thumbnails img{width:145px!important;height:95px!important}
+.property-body .stay-summary,.property-body .summary-reviews{border-radius:20px!important}
+.property-body .summary-cta{border-radius:28px!important;background:#29394F!important}
+.property-body .stay-summary .message-owner{border-radius:28px!important}
+@media(max-width:700px){.property-body .property-hero{height:350px!important}.property-body .photo-thumbnails img{width:96px!important;height:70px!important}}

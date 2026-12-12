@@ -1,0 +1,8 @@
+/* Customer / owner workspace visual parity */
+.account-body .customer-owner-greeting{margin:4px 0 24px}
+.account-body .customer-owner-greeting h1{font-family:Arial,sans-serif;font-size:clamp(25px,2.3vw,36px);font-weight:800;letter-spacing:-.035em;line-height:1.2;margin:10px 0 6px;color:#29394F}
+.account-body .customer-owner-greeting p{margin:0;color:#8390a7;font-size:14px;line-height:1.6}
+.account-body .customer-owner-greeting .section-kicker{color:#e76643;font-weight:800;font-size:11px;letter-spacing:.11em}
+.account-body .customer-card-grid{margin-top:20px}
+.account-body .page-intro{margin-bottom:26px}
+@media(max-width:650px){.account-body .customer-owner-greeting h1{font-size:26px}}

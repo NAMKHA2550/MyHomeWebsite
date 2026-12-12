@@ -1,0 +1,24 @@
+
+/* Preserve MyHome brand, heading type, cream background and navy accents. */
+.important-information,.booking-arrangements{box-sizing:border-box;min-width:0}
+.property-content>.important-information{background:transparent;border:0;border-bottom:1px solid #ece6dd;border-radius:0;padding:0 0 28px}
+.important-information h2,.booking-arrangements h2,.related-stays h2{font-family:Georgia,'Times New Roman',serif;color:#29394F}
+.information-facts{margin:0;line-height:1.7;font-family:inherit;font-size:14px}
+.information-facts>div{display:grid;grid-template-columns:155px minmax(0,1fr);gap:18px;padding:15px 0;border-bottom:1px solid #ece6dd}
+.information-facts dt{font-weight:600}.information-facts dd{margin:0;overflow-wrap:anywhere}
+.booking-arrangements{padding:22px;background:#fff;border:1px solid #ece6dd;border-radius:14px;margin:22px 0;font:inherit;color:inherit}
+.booking-arrangements h2{margin:0 0 18px;font-size:22px}.booking-arrangements p{line-height:1.7;overflow-wrap:anywhere}
+.booking-arrangements .detail-muted{color:#738091;font-size:12px}
+.contact-owner{padding:24px 0}.contact-owner .message-owner{display:inline-block;background:#29394F;color:#fff!important;border-radius:9px;padding:13px 22px}
+.related-stays{margin:38px 0}.related-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.related-card{background:white;border:1px solid #ece6dd;border-radius:14px;overflow:hidden;color:inherit}
+.related-card>img,.related-placeholder{width:100%;height:170px;object-fit:cover}.related-placeholder{display:grid;place-items:center;background:#eee9e1;color:#738091}
+.related-card>div:not(.related-placeholder){padding:18px}.related-card h3{font:700 18px Georgia,serif;margin:9px 0}.related-card p{color:#738091}.related-card strong{font-size:13px}
+.feedback-metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin:20px 0}
+.feedback-metrics .panel{margin:0}.feedback-metrics strong{display:block;font:700 28px Georgia,serif;margin-top:12px}
+.feedback-scroll{overflow-x:auto}.feedback-table{border-collapse:collapse;width:100%;font-size:14px}.feedback-table th,.feedback-table td{text-align:left;border-bottom:1px solid #ece6dd;padding:14px 12px;vertical-align:top}
+.feedback-category{margin:18px 0}.feedback-bar{height:8px;background:#eee9e1;border-radius:6px;overflow:hidden}.feedback-bar span{display:block;height:100%;background:#29394F}
+.feedback-status{display:inline-block;padding:6px 10px;border-radius:12px;background:#f0ece6}
+.feedback-filter{display:flex;flex-wrap:wrap;align-items:end;gap:15px}.feedback-filter .field{flex:1;min-width:140px}
+@media(max-width:1000px){.related-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.feedback-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:550px){.information-facts>div{grid-template-columns:1fr;gap:4px}.related-grid{grid-template-columns:1fr}.booking-arrangements{padding:18px}.feedback-metrics{grid-template-columns:1fr}}

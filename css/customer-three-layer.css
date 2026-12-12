@@ -1,0 +1,69 @@
+/* Customer-only visual layer; no layout or application logic changes. */
+html body.account-body.customer-workspace-2026.owner-workspace-2026 {
+ --cg-nav:rgba(41,57,79,.82); --cg-line:rgba(255,255,255,.42);
+ --cg-panel:rgba(240,246,252,.24); --cg-muted:#475569;
+ background:var(--summit-photo) center/cover fixed no-repeat!important;
+}
+html body.account-body.customer-workspace-2026.owner-workspace-2026 .account-layout aside.sidebar .sidebar-logo img.brand-mark{filter:none!important;width:32px!important;height:32px!important;object-fit:contain!important}
+html body.account-body.customer-workspace-2026.owner-workspace-2026 .sidebar-logo{gap:10px!important}
+html body.account-body.customer-workspace-2026.owner-workspace-2026 .sidebar-logo .mh-home-wordmark{font:800 26px Georgia,serif!important;color:white!important;white-space:nowrap}
+/* Outer frosted layer, inner opaque reading surfaces. */
+html body.account-body.customer-workspace-2026.owner-workspace-2026 .account-page{background:rgba(230,240,250,.20)!important;backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.4);border-radius:22px;padding:clamp(14px,1.6vw,24px)!important;box-sizing:border-box}
+html body.account-body.customer-workspace-2026.owner-workspace-2026 .account-page :is(.bh-panel,.mh-payment-panel,.compare-shell){background:rgba(230,240,250,.24)!important;border-color:rgba(255,255,255,.45)!important;color:#29394F!important}
+html body.account-body.customer-workspace-2026.owner-workspace-2026 .account-page :is(.panel,.customer-card,.customer-panel:not(.compare-shell),.unified-profile-card,.owner-settings-card,.settings-card,.info-card,.bh-card,.bh-policy,.mh-payment-row,.rs-card,.rs-stat,.journey-panel,.journey-summary,.stay-card,.ac-card,.compare-choice-body,.compare-table-wrap,.wa-list-panel,.wa-conversation,.wa-new-chat,.mh-help-hero,.mh-help-topic,.mh-help-panel,.mh-help-hero-aside,.receipt,.receipt-container,.bh-dialog,.mh-modal-box){background:#f8fafc!important;color:#29394F!important;border-color:#d6e0ea!important;backdrop-filter:none!important;box-shadow:0 4px 14px rgba(10,30,50,.10)!important;text-shadow:none!important}
+html body.account-body.customer-workspace-2026.owner-workspace-2026 .account-page :is(.panel,.customer-card,.customer-panel,.unified-profile-card,.owner-settings-card,.settings-card,.info-card,.bh-panel,.bh-card,.bh-policy,.mh-payment-panel,.mh-payment-row,.rs-card,.rs-stat,.journey-panel,.journey-summary,.stay-card,.ac-card,.compare-choice-body,.compare-table-wrap,.wa-list-panel,.wa-conversation,.wa-new-chat,.mh-help-hero,.mh-help-topic,.mh-help-panel,.mh-help-hero-aside,.receipt,.receipt-container,.bh-dialog,.mh-modal-box) :is(h1,h2,h3,h4,p,label,small,strong,th,td,.muted,.customer-muted,.bh-muted,.rs-muted,.journey-muted,.mh-payment-name,.mh-payment-amount,.receipt-label,.receipt-value,.field,.customer-row){color:#29394F!important;text-shadow:none!important;opacity:1}
+html body.account-body.customer-workspace-2026.owner-workspace-2026 .account-page :is(.bh-card,.mh-payment-row) :is(.bh-card-facts,.bh-booking-id){border-color:#d6e0ea!important;color:#29394F!important}
+html body.account-body.customer-workspace-2026.owner-workspace-2026 .account-page :is(.bh-card .bh-btn:not(.delete),.mh-payment-actions .mh-btn,.button,.receipt-btn-primary){background:#29394F!important;color:#fff!important;border-color:#29394F!important}
+html body.account-body.customer-workspace-2026.owner-workspace-2026 .account-page :is(.button.secondary,.receipt-btn-secondary,.bh-card .bh-btn.delete){background:#fff!important;color:#29394F!important;border-color:#aab9c9!important}
+html body.account-body.customer-workspace-2026.owner-workspace-2026 .account-page .bh-filters{background:#e6edf5!important;border-color:#d6e0ea!important}
+html body.account-body.customer-workspace-2026.owner-workspace-2026 .account-page .bh-filters button{color:#29394F!important}
+html body.account-body.customer-workspace-2026.owner-workspace-2026 .account-page .bh-filters button:is(.active,[aria-pressed=true]){background:#29394F!important;color:#fff!important}
+html body.account-body.customer-workspace-2026.owner-workspace-2026 .account-page :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]),textarea,select){background:#fff!important;color:#29394F!important;border-color:#b7c5d4!important;color-scheme:light}
+html body.account-body.customer-workspace-2026.owner-workspace-2026 .account-page :is(input,textarea)::placeholder{color:#64748b!important}
+html body.account-body.customer-workspace-2026.owner-workspace-2026 .account-page :is(.bh-pill,.paid-badge,.tag){text-shadow:none!important}
+@media print{html body.account-body.customer-workspace-2026.owner-workspace-2026,html body.account-body.customer-workspace-2026.owner-workspace-2026 .account-page{background:#fff!important;backdrop-filter:none!important;border:0!important;box-shadow:none!important}}
+
+/* Customer refinement: spacing, layered palette and readable controls. */
+html body.account-body.customer-workspace-2026.owner-workspace-2026 .account-topbar{margin-bottom:20px!important;background:rgba(30,57,83,.88)!important;border:1px solid rgba(255,255,255,.45)!important;border-radius:24px!important;box-shadow:0 5px 18px #10263e25!important}
+html body.account-body.customer-workspace-2026.owner-workspace-2026 .account-layout aside.sidebar{background:rgba(41,57,79,.92)!important}
+html body.account-body.customer-workspace-2026.owner-workspace-2026 .account-page{background:rgba(169,188,205,.48)!important;backdrop-filter:blur(8px)!important;border-color:rgba(255,255,255,.65)!important}
+html body.account-body.customer-workspace-2026.owner-workspace-2026 .account-page :is(.bh-panel:not(.bh-policy),.mh-payment-panel,.compare-shell){background:rgba(226,234,243,.55)!important;padding:20px!important;border-color:#ffffff80!important}
+html body.account-body.customer-workspace-2026.owner-workspace-2026 .account-page :is(.customer-card,.customer-panel,.panel,.bh-card,.mh-payment-row,.bh-policy){background:#f7f9fc!important;border-color:#d6e0ea!important}
+html body.account-body.customer-workspace-2026.owner-workspace-2026 .account-page .customer-card{border-top:3px solid #91abc5!important}
+html body.account-body.customer-workspace-2026.owner-workspace-2026 .account-page :is(.customer-row a,.customer-draft-quick a,.bh-policy summary,.bh-policy summary *, .unified-settings-panel a){color:#29394F!important;text-shadow:none!important}
+html body.account-body.customer-workspace-2026.owner-workspace-2026 .account-page .owner-settings-tab{background:#e2eaf3!important;color:#29394F!important;border:1px solid #b9cadd!important;text-shadow:none!important}
+html body.account-body.customer-workspace-2026.owner-workspace-2026 .account-page .owner-settings-tab:is(.active,[aria-selected=true]){background:#284663!important;color:#fff!important;border-color:#284663!important}
+html body.account-body.customer-workspace-2026.owner-workspace-2026 .account-page .owner-settings-tab:hover:not(.active){background:#cfdeec!important}
+html body.account-body.customer-workspace-2026.owner-workspace-2026 .account-topbar :is(.currency-trigger,.owner-bell,.mini-avatar,.owner-proto-toplinks){background:rgba(255,255,255,.12)!important;color:#fff!important;border-radius:18px!important}
+html body.account-body.customer-workspace-2026.owner-workspace-2026 .account-topbar :is(.mini-avatar span,.mini-avatar strong,.mini-avatar small,.owner-proto-toplinks a,.owner-bell svg){color:#fff!important}
+html body.account-body.customer-workspace-2026.owner-workspace-2026 .account-page :is(.customer-row a,.unified-settings-panel a):hover{text-decoration:underline!important}
+@media print{html body.account-body.customer-workspace-2026.owner-workspace-2026 .account-page{background:white!important;backdrop-filter:none!important}}
+
+/* Customer contrast and navigation stacking repair */
+html body.account-body.customer-workspace-2026.owner-workspace-2026 .account-page .wa-conversation .wa-conversation-head .wa-chat-info strong{color:#fff!important;text-shadow:none!important}
+html body.account-body.customer-workspace-2026.owner-workspace-2026 .account-page .wa-conversation .wa-conversation-head .wa-property-name{color:#e2eaf3!important}
+html body.account-body.customer-workspace-2026.owner-workspace-2026 .account-page .unified-settings-panel .owner-settings-tabs button.owner-settings-tab:not(.active):not([aria-selected=true]){background:#e2eaf3!important;color:#29394F!important;border:1px solid #b9cadd!important;text-shadow:none!important}
+html body.account-body.customer-workspace-2026.owner-workspace-2026 .account-page .unified-settings-panel .owner-settings-tabs button.owner-settings-tab:is(.active,[aria-selected=true]){background:#284663!important;color:white!important}
+html body.account-body.customer-workspace-2026.owner-workspace-2026 .account-content{overflow:visible!important}
+html body.account-body.customer-workspace-2026.owner-workspace-2026 .account-topbar{position:relative!important;z-index:100!important;overflow:visible!important;background:linear-gradient(110deg,rgba(27,55,82,.94),rgba(49,79,106,.86))!important;padding-inline:14px!important}
+html body.account-body.customer-workspace-2026.owner-workspace-2026 .account-page{position:relative!important;z-index:0!important}
+html body.account-body.customer-workspace-2026.owner-workspace-2026 .account-topbar .topbar-actions{overflow:visible!important;gap:10px!important}
+html body.account-body.customer-workspace-2026.owner-workspace-2026 .account-topbar :is(.owner-bell-wrap,.mh-profile-wrap){position:relative!important;z-index:102!important;overflow:visible!important}
+html body.account-body.customer-workspace-2026.owner-workspace-2026 .account-topbar :is(.owner-notice-panel,.mh-profile-menu){z-index:105!important;background:#f7f9fc!important;color:#29394F!important;backdrop-filter:none!important;box-shadow:0 12px 32px #10263e40!important}
+html body.account-body.customer-workspace-2026.owner-workspace-2026 .account-topbar :is(.owner-notice-panel,.mh-profile-menu) :is(a,button,strong,small,span,p){color:#29394F!important;text-shadow:none!important}
+html body.account-body.customer-workspace-2026.owner-workspace-2026 .account-topbar .mh-profile-menu a{background:transparent!important}
+html body.account-body.customer-workspace-2026.owner-workspace-2026 .account-topbar .mh-profile-menu a:hover{background:#e2eaf3!important}
+html body.account-body.customer-workspace-2026.owner-workspace-2026 .account-topbar .mh-account-profile{padding:5px 12px!important;border-radius:20px!important;gap:9px!important}
+html body.account-body.customer-workspace-2026.owner-workspace-2026 .account-topbar .owner-proto-toplinks{padding:5px 12px!important;background:rgba(255,255,255,.10)!important}
+
+/* Booking history contrast */
+html body.account-body.customer-workspace-2026.owner-workspace-2026 .account-page details.bh-panel.bh-policy > summary.bh-title,
+html body.account-body.customer-workspace-2026.owner-workspace-2026 .account-page details.bh-panel.bh-policy > summary.bh-title::before,
+html body.account-body.customer-workspace-2026.owner-workspace-2026 .account-page details.bh-panel.bh-policy > summary.bh-title::after {color:#29394F!important;text-shadow:none!important;opacity:1!important;}
+html body.account-body.customer-workspace-2026.owner-workspace-2026 .account-page .bh-card .bh-photo {background:#e3eaf2!important;color:#344b63!important;}
+html body.account-body.customer-workspace-2026.owner-workspace-2026 .account-page .bh-card .bh-photo span {color:#344b63!important;text-shadow:none!important;}
+
+/* Quick access contrast, scoped to customer dashboard. */
+html body.account-body.customer-workspace-2026.owner-workspace-2026 .account-page .customer-panel .customer-draft-quick a{background:#e5edf5!important;color:#29394F!important;border:1px solid #cbd8e5!important;border-radius:16px!important;text-shadow:none!important;opacity:1!important}
+html body.account-body.customer-workspace-2026.owner-workspace-2026 .account-page .customer-panel .customer-draft-quick a span{color:#29394F!important;text-shadow:none!important;opacity:1!important}
+html body.account-body.customer-workspace-2026.owner-workspace-2026 .account-page .customer-panel .customer-draft-quick a:hover{background:#d3e1ef!important;color:#29394F!important}

@@ -1,0 +1,47 @@
+/* Scoped feature additions. Original logo, branding and shared styles unchanged. */
+.mh-category-circles{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px;margin:24px 0}.mh-category{text-align:center}.mh-category-circle{display:grid!important;place-items:center;width:112px;height:112px;margin:14px auto;padding:0!important;border:0!important;border-radius:50%!important;background:conic-gradient(#269768 0 var(--positive),#d55757 var(--positive) var(--negative),#a8adb5 var(--negative) 100%)!important;color:inherit!important}.mh-category-circle>span{width:82px;height:82px;display:flex;flex-direction:column;justify-content:center;border-radius:50%;background:var(--panel,#fff);color:#273344}.mh-category-circle b{font-size:25px}.mh-category-circle small{font-size:12px}.mh-category-circle[aria-expanded=true]{outline:3px solid #b98b50;outline-offset:4px}.mh-category-circle:focus-visible{outline:3px solid #b98b50;outline-offset:4px}.mh-positive{color:#20794f}.mh-negative{color:#b73b3b}.mh-category-reviews{border-top:1px solid #ddd;padding-top:16px}.mh-inbox.inbox-layout{display:block}.mh-inbox .thread-link{position:relative;padding-right:65px}.mh-inbox .thread-link small{display:block}.mh-unread-count{background:#d73535!important;color:#fff!important;border-radius:50%;min-width:24px;height:24px;display:inline-flex;align-items:center;justify-content:center;padding:0 5px;position:absolute;right:18px;top:22px}.mh-inbox .chat-message{border-radius:16px}.mh-inbox .chat-message.mine{border-bottom-right-radius:3px}.mh-inbox .chat-message:not(.mine){border-bottom-left-radius:3px}[hidden]{display:none!important}@media(max-width:1000px){.mh-category-circles{grid-template-columns:repeat(3,minmax(0,1fr))}}@media(max-width:600px){.mh-category-circles{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+.mh-category-circle.mh-no-data{background:#d1d5db!important}.mh-inbox .thread-list{max-height:none;overflow:visible}
+
+.account-body .detail-review .feedback-reply-link {
+    display: inline-block;
+    margin: 8px 0 4px;
+    color: #29394f;
+    font-weight: 700;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+.account-body .detail-review .feedback-reply-link:hover {
+    color: #29394f;
+    text-decoration-thickness: 2px;
+}
+.account-body .detail-review .feedback-reply-link:focus-visible {
+    outline: 2px solid #245a96;
+    outline-offset: 2px;
+}
+
+.account-body .detail-review .feedback-review-heading {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 4px 14px;
+}
+
+.account-body .feedback-review-heading .feedback-reply-link {
+    margin: 0;
+}
+
+.account-body .feedback-review > p {
+    margin: 8px 0 0;
+    overflow-wrap: anywhere;
+}
+
+.account-body .mh-smart-recommendation .feedback-review {
+    margin: 0;
+    padding: 12px 0;
+}
+
+.account-body .mh-smart-recommendation .feedback-review + .feedback-review {
+    border-top: 1px solid #dce4ec;
+}

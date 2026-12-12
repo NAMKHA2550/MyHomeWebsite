@@ -1,0 +1,45 @@
+.owner-bell-wrap{position:relative;z-index:30}.owner-bell{border:0;border-radius:28px;background:#eaf1fc;color:#244f92;padding:10px 14px;font-weight:700;cursor:pointer}.owner-notice-panel{position:absolute;right:0;top:calc(100% + 12px);width:min(340px,90vw);background:#fff;border:1px solid #e3e9f3;border-radius:15px;box-shadow:0 16px 40px #1a315124;padding:16px;color:#1c2d4b}.owner-notice-panel[hidden]{display:none}.owner-notice-header{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:4px}.owner-mark-read{border:1px solid #e2e8f2;border-radius:8px;background:#fff;color:#243652;padding:8px 10px;cursor:pointer}.owner-notice-scroll{max-height:330px;overflow:auto}.owner-notice-row{display:flex;gap:9px;align-items:flex-start;padding:12px 2px;border-bottom:1px solid #e4eaf3;color:#243652;text-decoration:none}.owner-notice-row strong{font-size:13px;font-weight:500}.owner-notice-row small{display:block;font-size:11px;color:#8290a3;margin-top:3px}.owner-notice-row.is-unread strong{font-weight:750}.owner-notice-row.is-unread{background:#f5f8fe}.owner-notice-empty{padding:14px 0;color:#6a788e}.owner-notice-footer{display:block;text-align:center;padding:12px 0 0;color:#24579b;font-size:12px;text-decoration:none}.owner-settings-tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}.owner-settings-tab{border:1px solid #dce4f0;background:white;border-radius:9px;padding:10px 14px;color:#1b3153;cursor:pointer}.owner-settings-tab.active{background:#eaf1fc;border-color:#aac4eb;color:#194c93;font-weight:700}.owner-settings-pane[hidden]{display:none}.owner-settings-row{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:13px 0;border-bottom:1px solid #e4eaf3}.owner-settings-row select{max-width:230px;width:45%;padding:9px;border:1px solid #d8e1ee;border-radius:8px}.owner-theme-options{display:flex;gap:10px;flex-wrap:wrap}.owner-theme-options label{border:1px solid #dce4ef;border-radius:12px;padding:15px;cursor:pointer}.owner-theme-options input{accent-color:#255b9e}.owner-settings-note{font-size:12px;color:#687992;margin:10px 0}.owner-dark{background:#111b2b;color:#e5edfa}.owner-dark .account-content,.owner-dark .account-page{background:#111b2b;color:#e5edfa}.owner-dark .panel,.owner-dark .account-topbar,.owner-dark .sidebar,.owner-dark .owner-notice-panel,.owner-dark .owner-settings-tab,.owner-dark .owner-mark-read{background:#1d2b41;color:#e5edfa;border-color:#3a4a63}.owner-dark .owner-notice-row{color:#e5edfa;border-color:#3a4a63}.owner-dark .owner-notice-row.is-unread{background:#2a3d58}.owner-dark .owner-settings-row{border-color:#3a4a63}.owner-dark .owner-settings-row select{background:#25364f;color:#e5edfa}.owner-dark .owner-theme-options label{border-color:#3a4a63}@media(max-width:650px){.owner-notice-panel{right:-75px}.owner-settings-row{align-items:flex-start;flex-direction:column}.owner-settings-row select{width:100%;max-width:none}}
+/* Owner topbar: Explore stays before notifications */
+.owner-explore-link{white-space:nowrap;text-decoration:none;font-weight:600}
+.owner-switch-row{display:grid;grid-template-columns:minmax(0,1fr) 54px;align-items:center;gap:20px}
+.owner-switch-row>label:first-child{min-width:0;max-width:none;margin:0}
+.owner-switch{display:block;position:relative;width:48px;height:27px;cursor:pointer;justify-self:end}
+.owner-switch input{position:absolute;opacity:0;width:100%;height:100%;margin:0;cursor:pointer;z-index:1}
+.owner-switch-track{display:block;width:48px;height:27px;border-radius:30px;background:#aeb8c7;transition:background .2s}
+.owner-switch-track:after{content:"";position:absolute;left:3px;top:3px;width:21px;height:21px;background:#fff;border-radius:50%;box-shadow:0 1px 3px #0003;transition:transform .2s}
+.owner-switch input:checked+.owner-switch-track{background:#244f92}
+.owner-switch input:checked+.owner-switch-track:after{transform:translateX(21px)}
+.owner-switch input:focus-visible+.owner-switch-track{outline:3px solid #91b8f5;outline-offset:3px}
+.owner-delete-button{display:inline-block;padding:12px 16px;border:1px solid #c94a4a;border-radius:9px;color:#b32e38;text-decoration:none;font-weight:700}
+.owner-dark .owner-delete-button{color:#ff9c9c}
+@media(max-width:650px){.owner-switch-row{display:grid;grid-template-columns:minmax(0,1fr) 54px;align-items:center}.owner-explore-link{font-size:12px}}
+
+/* Full notification centre */
+.owner-notification-heading{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.owner-notification-filters{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0}
+.owner-notification-filters button{border:1px solid #dce4f0;border-radius:9px;padding:9px 14px;background:#fff;color:#1b3153;cursor:pointer}
+.owner-notification-filters button.active{background:#eaf1fc;border-color:#aac4eb;color:#194c93;font-weight:700}
+.owner-centre-item{display:flex;align-items:center;gap:16px;padding:17px 12px;border-bottom:1px solid #e5eaf1;color:#20304c;text-decoration:none;border-radius:8px}
+.owner-centre-item.is-unread{background:#f4f8ff}.owner-centre-item[hidden]{display:none}
+.owner-centre-icon{font-size:22px}.owner-centre-text{flex:1;display:grid;gap:5px}.owner-centre-text small{color:#8190a6}
+.owner-centre-dot{width:8px;height:8px;border-radius:50%;background:transparent}.owner-centre-item.is-unread .owner-centre-dot{background:#2c64b3}
+.owner-notification-centre #centreEmpty[hidden]{display:none}
+.owner-dark .owner-centre-item{color:#e5edfa;border-color:#3a4a63}.owner-dark .owner-centre-item.is-unread{background:#2a3d58}
+.owner-dark .owner-notification-filters button{background:#1d2b41;color:#e5edfa;border-color:#3a4a63}
+
+/* Owner sidebar: scroll navigation while keeping footer within navy background. */
+.account-layout .sidebar{height:100vh;min-height:0;overflow:hidden;display:flex;flex-direction:column;box-sizing:border-box}
+.account-layout .sidebar .side-links{flex:1 1 auto;min-height:0;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin}
+.account-layout .sidebar .sidebar-bottom{flex:0 0 auto;margin-top:0}
+.owner-calendar-preview{margin-top:12px}
+.owner-calendar-preview .owner-calendar-day{min-height:76px;overflow:hidden}
+.owner-calendar-preview .owner-calendar-event{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:10px}
+@media(max-width:700px){.owner-calendar-preview .owner-calendar-day{min-height:52px;padding:4px}.owner-calendar-preview .owner-calendar-event{display:none}}
+
+/* Keep the header notification action readable over the top bar's button styles. */
+html body #ownerNoticePanel .owner-notice-header button#ownerMarkAll {
+    background: #fff !important;
+    color: #0a0f1c !important;
+    -webkit-text-fill-color: #0a0f1c !important;
+    text-shadow: none !important;
+}

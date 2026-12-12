@@ -1,0 +1,41 @@
+html body.customer-workspace-2026.guest-dark {
+    color-scheme: dark;
+    background-color: #111c2d !important;
+    color: #edf4ff;
+}
+
+html body.account-body.customer-workspace-2026.owner-workspace-2026.guest-dark .account-content {
+    background-color: #132135e8 !important;
+}
+
+html body.account-body.customer-workspace-2026.owner-workspace-2026.guest-dark .account-page
+    :is(.panel,.customer-card,.customer-panel,.unified-profile-card,.owner-settings-card,.settings-card,.info-card,.bh-card,.bh-policy,.mh-payment-row,.rs-card,.rs-stat,.journey-panel,.journey-summary,.stay-card,.ac-card,.compare-card,.mh-help-hero,.mh-help-topic,.mh-help-panel,.wa-list-panel,.wa-conversation,.wa-conversation-head,.wa-composer,.wa-chat-row[aria-current=page]) {
+    color: #edf4ff !important;
+    background: #22334a !important;
+    border-color: #475a75 !important;
+}
+
+html body.account-body.customer-workspace-2026.owner-workspace-2026.guest-dark .account-page
+    :is(.panel,.customer-card,.customer-panel,.unified-profile-card,.owner-settings-card,.settings-card,.info-card,.bh-card,.bh-policy,.mh-payment-row,.rs-card,.rs-stat,.journey-panel,.journey-summary,.stay-card,.ac-card,.compare-card,.mh-help-hero,.mh-help-topic,.mh-help-panel,.wa-list-panel,.wa-conversation,.wa-conversation-head)
+    :is(h1,h2,h3,h4,p,span,strong,small,label,dt,dd,summary,.muted,.rs-muted,.rs-row, .wa-chat-meta) {
+    color: #e4eefd !important;
+}
+
+html body.account-body.customer-workspace-2026.owner-workspace-2026.guest-dark .account-page
+    :is(input:not([type=checkbox]):not([type=radio]):not([type=submit]),select,textarea,.wa-history,.mh-help-faq,.mh-help-steps li) {
+    color: #edf4ff !important;
+    background: #17263a !important;
+    border-color: #60748f !important;
+}
+
+html body.customer-workspace-2026.guest-dark .wa-guest .wa-history>article.wa-bubble {
+    background: #2d405b;
+    border-color: #60748f;
+}
+
+html body.customer-workspace-2026.guest-dark .wa-guest .wa-history>article.wa-mine {background:#395675}
+html body.customer-workspace-2026.guest-dark .wa-guest .wa-chat-row:hover {background:#344c67}
+html body.customer-workspace-2026.guest-dark .wa-guest .wa-day {background:#30465f}
+html body.customer-workspace-2026.guest-dark .owner-settings-tab {background:#1a2b42!important;color:#e4eefd!important;border-color:#60748f!important}
+html body.customer-workspace-2026.guest-dark .owner-settings-tab.active {background:#496784!important}
+html body.customer-workspace-2026.guest-dark :is(.message,.error) {color:#fff!important;background:#284258!important}

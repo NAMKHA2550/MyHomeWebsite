@@ -1,0 +1,86 @@
+#mh-auth-final .card .reactivation-details {
+    margin-top: 20px;
+    padding: 14px 16px;
+    border: 1px solid #d4e0eb;
+    border-radius: 14px;
+    background: #edf3f9;
+    text-align: left;
+    overflow-wrap: anywhere;
+}
+
+.reactivation-details p { margin: 0; }
+.reactivation-details p + p {
+    margin-top: 10px;
+    padding-top: 10px;
+    border-top: 1px solid #d4e0eb;
+}
+
+.reactivation-details :is(span, strong) { display: block; }
+.reactivation-details span { font-size: .85rem; }
+
+#mh-auth-final .card :is(.reactivation-verify, .reactivation-send) { margin-top: 22px; }
+.reactivation-verify label { text-align: left; }
+
+#mh-auth-final .card .reactivation-digits:not([hidden]) {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: clamp(5px, 1.8vw, 10px);
+}
+
+#mh-auth-final .card .reactivation-digits input {
+    box-sizing: border-box;
+    height: clamp(43px, 8vw, 53px);
+    min-width: 0;
+    width: 100%;
+    padding-inline: 0 !important;
+    font-size: 1.3rem;
+    font-weight: 700;
+    text-align: center;
+}
+
+.reactivation-divider {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #475970;
+    margin: 16px 0 11px;
+    font-size: .875rem;
+}
+
+.reactivation-divider::before, .reactivation-divider::after {
+    content: "";
+    height: 1px;
+    flex: 1;
+    background: #c6d4e2;
+}
+
+#mh-auth-final .card .reactivation-countdown strong {
+    display: inline-block;
+    margin-left: 5px;
+    padding: 2px 8px;
+    border-radius: 7px;
+    background: #dce7f2;
+    font-variant-numeric: tabular-nums;
+}
+
+.reactivation-secondary {
+    width: 100%;
+    min-height: 45px;
+    margin-top: 10px;
+    border-radius: 999px;
+    border: 1px solid #becedf;
+    background: #f7faff;
+    color: #29394f;
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.reactivation-secondary:disabled {
+    cursor: not-allowed;
+    background: #e3ebf4;
+    color: #59697b;
+}
+
+#mh-auth-final .card .reactivation-hint { margin: 10px 0 0; font-size: .85rem; }
+#mh-auth-final .card .reactivation-signout { margin: 18px 0 0; font-size: .9rem; }

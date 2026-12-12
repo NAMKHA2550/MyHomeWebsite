@@ -1,0 +1,81 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Fraunces:wght@500;600;700&display=swap');
+.about-public *, .about-wrap *{box-sizing:border-box}
+.about-public{margin:0;color:#29394f;font:14px/1.65 Inter,Arial,sans-serif;background:#a8bbcf url('../assets/mount-kinabalu.png') center/cover fixed no-repeat}
+.about-nav a,.about-wrap a{color:inherit;text-decoration:none}
+.about-wrap button{font:inherit;cursor:pointer}
+.about-nav{margin:18px auto;max-width:1400px;width:94%;padding:18px 30px;display:flex;align-items:center;justify-content:space-between;background:#25364ce8;color:white;border:1px solid #ffffff55;border-radius:25px;backdrop-filter:blur(18px)}
+.about-logo{display:flex;align-items:center;gap:8px;font:bold 25px Georgia,serif}
+.about-logo img{width:32px;height:32px}
+.about-nav nav{display:flex;gap:24px;flex-wrap:wrap}
+.about-wrap{max-width:1120px;width:94%;margin:20px auto 40px;padding:24px;background:#dce8f04d;border:1px solid #ffffff99;border-radius:30px;backdrop-filter:blur(18px)}
+.about-panel{background:rgba(250,253,255,.91);border:1px solid #ffffffb0;border-radius:22px;padding:28px;margin-bottom:18px}
+.about-hero{padding:48px 32px;background:linear-gradient(110deg,#23354ce8,#23354c65),url('../assets/mount-kinabalu.png') center/cover;color:white}
+.about-kicker{font-size:11px;letter-spacing:2px;font-weight:700}
+.about-wrap :is(h1,h2,h3,p){margin:0 0 10px}
+.about-wrap :is(h1,h2){font-family:Fraunces,Georgia,serif}
+.about-wrap h1{font-size:clamp(28px,4vw,42px);line-height:1.2}
+.about-wrap h2{font-size:25px}
+.about-wrap h3{font-size:16px}
+.about-wrap p{max-width:780px}
+.about-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.about-three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.about-type{display:block;overflow:hidden;background:#fff;border-radius:18px;border:1px solid #d9e2eb;transition:transform .2s}
+.about-type:hover{transform:translateY(-4px)}
+.about-type img{width:100%;height:185px;object-fit:cover;display:block}
+.about-type div{padding:18px}
+.about-feature{padding:18px;background:#e7eef5;border-radius:16px}
+.about-wrap .about-btn{display:inline-flex;align-items:center;justify-content:center;border:0;border-radius:999px;background:#29394f;color:white;padding:10px 24px;font-weight:600}
+.about-wrap .about-btn:hover{background:#40536b}
+.about-end{text-align:center;background:#29394f;color:white}
+.about-end p{margin:0 auto 18px}
+.about-wrap .about-end .about-btn{background:white;color:#29394f}
+.about-foot{text-align:center;color:#29394f;font-size:12px}
+.about-hom{display:flex;align-items:center;justify-content:space-between;gap:20px}
+.about-nav a:focus-visible,.about-wrap a:focus-visible,.about-wrap button:focus-visible{outline:3px solid #dba84c;outline-offset:4px}
+@media(max-width:650px){.about-grid,.about-three{grid-template-columns:1fr}
+.about-wrap{padding:12px}
+.about-panel{padding:20px}
+.about-nav{padding:14px;gap:15px;flex-wrap:wrap}
+.about-hom{align-items:flex-start;flex-direction:column}}
+@media(prefers-reduced-motion:reduce){.about-type{transition:none}}
+.about-feature-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.about-feature{background:rgba(245,249,252,.94);border:1px solid #fff;padding:16px}
+.about-feature-icon{display:block;width:23px;height:23px;margin-bottom:9px}
+.about-feature p{margin-bottom:0}
+.about-hom-mark{width:88px;height:98px;flex:none}
+.about-hom-copy{flex:1}
+.about-hom .about-btn{flex:none}
+@media(max-width:650px){.about-feature-grid{grid-template-columns:1fr}
+.about-hom{flex-direction:row;flex-wrap:wrap}
+.about-hom-copy{min-width:150px}
+.about-hom-mark{width:65px;height:76px}}
+.account-page .about-wrap {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    backdrop-filter: none;
+}
+.account-page .about-wrap .about-hero {
+    padding: clamp(24px, 4vw, 48px);
+}
+/* Workspace text defaults also apply to the light About Us cards. */
+body.account-body .account-page .about-wrap .about-panel:not(.about-hero,.about-end) {
+    color: #29394f !important;
+}
+body.account-body .account-page .about-wrap .about-panel:not(.about-hero,.about-end) :is(h2,h3,p,.about-feature-icon) {
+    color: #29394f !important;
+    text-shadow: none !important;
+}
+.about-public .about-wrap .about-panel:is(.about-hero,.about-end) :is(h1,h2,p),
+body.account-body .account-page .about-wrap .about-panel:is(.about-hero,.about-end) :is(h1,h2,p) {
+    color: #fff !important;
+}
+@media (max-width: 850px) {
+    .account-page .about-three {
+        grid-template-columns: 1fr;
+    }
+}

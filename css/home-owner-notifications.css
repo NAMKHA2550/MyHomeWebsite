@@ -1,0 +1,8 @@
+/* Homepage owner notification dropdown, aligned with MyHome header */
+.account-actions .home-owner-bell-wrap{display:flex;align-items:center;position:relative;z-index:120}
+.account-actions .home-owner-bell-wrap .owner-bell{display:inline-flex;align-items:center;gap:5px;padding:9px 12px;white-space:nowrap;font-family:inherit}
+.account-actions .home-owner-bell-wrap .owner-notice-panel{z-index:150;text-align:left;line-height:1.5;max-width:calc(100vw - 24px)}
+.account-actions .home-owner-bell-wrap .owner-notice-panel *{box-sizing:border-box}
+.account-actions .home-owner-bell-wrap .owner-notice-panel a{color:#243652}
+.account-actions .home-owner-bell-wrap .owner-notice-footer{color:#24579b}
+@media(max-width:700px){.account-actions .home-owner-bell-wrap .owner-notice-panel{right:-65px;width:min(340px,calc(100vw - 24px))}}

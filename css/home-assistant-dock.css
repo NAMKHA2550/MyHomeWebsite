@@ -1,0 +1,1 @@
+#mhAssistant{position:fixed!important;right:14px;bottom:22px;z-index:1000;touch-action:none}#mhAssistantTrigger{cursor:grab;touch-action:none}#mhAssistantTrigger:active{cursor:grabbing}#mhChat{position:absolute;right:0;bottom:75px;max-height:min(65vh,560px)}@media(max-width:600px){#mhChat{width:min(340px,90vw)}}

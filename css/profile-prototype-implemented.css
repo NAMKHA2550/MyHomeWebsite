@@ -1,0 +1,24 @@
+/* Approved dashboard prototype, loaded last; no links or PHP actions changed */
+.account-body {background:#f3f3f3!important;color:#29394F!important}
+.account-body .sidebar {background:linear-gradient(180deg,#1c2b48 0%,#29394F 100%)!important;border-radius:0 0 18px 18px}
+.account-body .sidebar-logo img {filter:none!important;max-width:100%;object-fit:contain}
+.account-body .account-topbar {background:#f3f3f3!important;border-bottom:1px solid #e4e5e9!important}
+.account-body .account-topbar>span:first-child {font-weight:800!important;background:none!important;border:0!important;box-shadow:none!important}
+.account-body .account-main {max-width:none}
+/* Owner accommodation list: compact image-top cards matching approved prototype */
+.account-body .ac-grid {display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:18px!important;align-items:start!important}
+.account-body .ac-card {min-width:0!important;overflow:hidden!important;border-radius:18px!important;background:#fff!important;box-shadow:0 7px 24px rgba(10,15,28,.07)!important}
+.account-body .ac-card .ac-photo {height:175px!important;min-height:0!important;position:relative!important;overflow:hidden!important}
+.account-body .ac-card .ac-photo img {width:100%!important;height:100%!important;object-fit:cover!important;display:block!important}
+.account-body .ac-card .ac-card-body {padding:14px 16px 12px!important;min-height:120px!important}
+.account-body .ac-card .ac-card-body h3 {font-size:20px!important;line-height:1.16!important;margin:0 0 5px!important;font-family:Fraunces,Georgia,serif!important}
+.account-body .ac-card .ac-info {display:flex!important;flex-wrap:wrap!important;gap:8px!important}
+.account-body .ac-card .card-actions {padding:8px 14px 12px!important}
+.account-body .metrics {display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:0!important;background:#fff!important;border-radius:18px!important;overflow:hidden!important;margin:18px 0!important}
+.account-body .metrics .metric {border:0!important;border-right:1px solid #eee!important;border-radius:0!important;box-shadow:none!important;background:transparent!important;padding:18px 22px!important}
+.account-body .metrics .metric:last-child{border-right:0!important}
+.account-body .ac-heading {display:flex!important;align-items:center!important;justify-content:flex-end!important;gap:10px!important}
+/* Profile cards and form controls stay usable */
+.account-body .panel,.account-body input,.account-body select,.account-body textarea {border-radius:15px!important}
+@media(max-width:1080px){.account-body .ac-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+@media(max-width:650px){.account-body .ac-grid{grid-template-columns:1fr!important}.account-body .metrics{grid-template-columns:1fr!important}.account-body .metrics .metric{border-right:0!important;border-bottom:1px solid #eee!important}}

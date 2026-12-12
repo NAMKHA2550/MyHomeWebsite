@@ -1,0 +1,18 @@
+html body .hero#home header.top,
+html body.mh-module-theme header.hero>nav.nav {
+    background: #49382f !important;
+}
+
+html body.mh-module-theme.property-body header.property-nav {
+    background: #29394F !important;
+}
+
+html body.mh-module-theme.property-body .mh-property-search{background:transparent!important;box-shadow:none!important;border:0!important;backdrop-filter:none!important;padding:0!important}
+html body.mh-module-theme.property-body .property-footer{padding:20px 28px!important;box-sizing:border-box!important}
+html body.property-body :is(.tour-link,.room-tour,.tour-trigger){color:white!important;background:transparent!important;box-shadow:none!important;text-shadow:none!important;filter:none!important}html body.property-body :is(.tour-link,.room-tour) svg{color:white!important;filter:none!important}
+html body .mh-growth .mh-offer{background:transparent!important;box-shadow:none!important;border:0!important}html body .mh-promo-overlay :is(b,small,strong){color:white!important;text-shadow:none!important}
+html body .mh-promo-modal{max-height:90vh;overflow:auto} .mh-saved-heart{display:inline-flex!important;align-items:center;justify-content:center;color:white!important;text-decoration:none!important;padding:6px!important}.mh-saved-heart svg{width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:1.7}
+.hom-districts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;max-height:240px;overflow:auto}.hom-districts button{overflow:hidden;display:flex;flex-direction:column;align-items:center;gap:5px}.hom-districts img{width:100%;height:65px;object-fit:cover;border-radius:8px}.hom-calendar{background:white;color:#29394f;padding:10px;border-radius:14px}.hom-calendar-head{display:flex;justify-content:space-between;align-items:center}.hom-calendar-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:3px;text-align:center}.hom-calendar-grid button{padding:6px 0!important;min-width:0!important}.hom-calendar-grid button.selected{background:#49382f!important;color:white!important}.hom-calendar-grid button:disabled{opacity:.35}.hom-calendar p{font-size:12px}.hom-calendar-grid span{font-size:11px}
+
+html body.account-body.owner-workspace-2026:not(.customer-workspace-2026) .account-page .mh-growth .mh-offer{background:transparent!important;box-shadow:none!important;border:0!important}html body.account-body.owner-workspace-2026 .account-page .mh-promo-overlay :is(b,small,strong){color:white!important;text-shadow:none!important}
+html body.account-body.owner-workspace-2026:not(.customer-workspace-2026) .account-page .ac-grid .owner-proto-photo-title :is(h3,small){color:#fff!important;text-shadow:none!important}

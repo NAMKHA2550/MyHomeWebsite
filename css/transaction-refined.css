@@ -1,0 +1,58 @@
+@media screen {
+html body.mh-module-theme.property-body .mh-property-search{min-height:0!important;height:auto!important;margin:12px clamp(12px,2.5vw,40px)!important;padding:14px 20px!important;width:auto!important;box-sizing:border-box!important;z-index:20!important;overflow:visible!important;}
+html body.mh-module-theme.property-body .mh-property-search .mh-search-form{max-width:none!important;width:100%!important;margin:0!important;padding:12px 16px!important;background:#f5f8fc!important;border:1px solid #d6e2ee!important;border-radius:18px!important;box-sizing:border-box!important;backdrop-filter:none!important;}
+html body.mh-module-theme.property-body .mh-property-search .mh-search-form > label{color:#29394F!important;text-shadow:none!important;}
+html body.mh-module-theme.property-body .mh-property-search :is(#detailLocation,#detailGuests,#searchDateTrigger){background:#fff!important;color:#29394F!important;border:1px solid #c6d4e2!important;font-size:14px!important;}
+html body.mh-module-theme.property-body .mh-property-search button[type=submit]{background:#29394F!important;color:white!important;border-radius:999px!important;}
+html body.mh-module-theme.mh-transaction{background:url('../assets/approved-kinabalu-summit.png') center/cover fixed no-repeat!important;color:#29394F!important;}
+html body.mh-module-theme.mh-transaction .container{background:rgba(195,215,234,.43)!important;border:1px solid #ffffffa0!important;border-radius:28px!important;backdrop-filter:blur(12px)!important;padding:clamp(14px,2vw,28px)!important;margin:18px auto 28px!important;min-height:0!important;box-sizing:border-box!important;}
+html body.mh-module-theme.mh-transaction .mh-unified-header{background:#29394F!important;border:1px solid #ffffff55!important;border-radius:24px!important;margin:10px auto!important;width:94%!important;box-sizing:border-box!important;}
+html body.mh-module-theme.mh-transaction :is(.card,.mh-confirm-card,.mh-expiry-card,.modal-box,.processing-card){background:#f5f8fc!important;color:#29394F!important;border:1px solid #d6e2ee!important;border-radius:22px!important;text-shadow:none!important;}
+html body.mh-module-theme.mh-transaction .card :is(h1,h2,h3,h4,p,label,small,.form-label,.hint,.section-description,.hotel-info,.hotel-name,.hotel-type,.price-row,.price-description,.summary-row,.summary-price,.deposit-note,.checkout-note,.method-title,.method-description,.stay-label,.stay-value,.payment-heading,.payment-description,.success-title,.success-description,.glass-note,.mh-section-desc,.mh-personal-heading,.label,.value,.amount,.small){color:#29394F!important;text-shadow:none!important;}
+html body.mh-module-theme.mh-transaction .card :is(input:not([type=checkbox]):not([type=radio]):not([type=hidden]),select,textarea,.guest-counter,.form-control){background:#fff!important;color:#29394F!important;border-color:#bdccdc!important;border-radius:14px!important;color-scheme:light!important;}
+html body.mh-module-theme.mh-transaction .card :is(.counter-btn,.policy-link,.edit-link,.mh-step2-back){color:#29394F!important;}
+html body.mh-module-theme.mh-transaction .card :is(.stat-box,.stay-box,.total-box,.rental-info,.checkout-note,.summary-property,.notice,.timer-box,.glass-total,.mh-stay-card,.mh-deposit-note,.gateway-note){background:#e4edf6!important;color:#29394F!important;border-color:#cbd9e7!important;border-radius:16px!important;text-shadow:none!important;}
+html body.mh-module-theme.mh-transaction .card :is(.total-box,.stat-box,.timer-box,.stay-box,.guest-counter) :is(span,strong,b,div){color:#29394F!important;text-shadow:none!important;}
+html body.mh-module-theme.mh-transaction :is(.btn-primary,.btn-gold,.pay-btn,.pay-button,.dark-button,.policy-done,.mh-receipt-btn){background:#29394F!important;color:#fff!important;border-color:#29394F!important;border-radius:999px!important;}
+html body.mh-module-theme.mh-transaction :is(.btn-primary,.btn-gold,.pay-btn,.pay-button):disabled{opacity:.5!important;cursor:not-allowed!important;}
+html body.mh-module-theme.mh-transaction :is(.stepper,.mh-progress){background:rgba(41,57,79,.65)!important;border:1px solid #ffffff70!important;border-radius:22px!important;color:#fff!important;}
+html body.mh-module-theme.mh-transaction :is(.stepper,.mh-progress) :is(.step,.step span,.step strong,.step div){color:#fff!important;}
+html body.mh-module-theme.mh-transaction :is(.stepper,.mh-progress) .step.active :is(.num,.step-number,.step-circle){background:#fff!important;color:#29394F!important;}
+html body.mh-module-theme.mh-transaction .card .method{background:#fff!important;color:#29394F!important;border:1px solid #c6d4e2!important;border-radius:16px!important;}
+html body.mh-module-theme.mh-transaction .card .method:is(.selected,.active,:has(input:checked)){background:#dce9f5!important;border-color:#29394F!important;}
+@media(max-width:600px){html body.mh-module-theme.property-body .mh-property-search{padding:8px!important;margin:8px!important;}html body.mh-module-theme.property-body .mh-property-search .mh-search-form{padding:10px!important;}html body.mh-module-theme.mh-transaction .container{padding:10px!important;}}
+}
+@media screen {
+html:has(body.mh-module-theme.mh-transaction){background:#214d79 url('../assets/approved-kinabalu-summit.png') center/cover fixed no-repeat!important;}
+html body.mh-module-theme.mh-transaction{margin:0!important;display:flow-root;min-height:100vh!important;}
+html body.mh-module-theme.property-body .mh-property-search .mh-search-form :is(select,.select-trigger,.styled-select .select-trigger,#searchDateTrigger){background:#fff!important;color:#29394F!important;border:1px solid #b9cbdc!important;border-radius:14px!important;min-height:42px;box-shadow:0 2px 5px #142b430a;text-shadow:none!important;}
+html body.mh-module-theme.property-body .mh-property-search .mh-search-form :is(.select-trigger,.select-menu,.select-option,select) :is(span,svg,option){color:#29394F!important;text-shadow:none!important;}
+html body.mh-module-theme.property-body .mh-property-search .mh-search-form :is(.select-menu,.select-option,option){background:#fff!important;color:#29394F!important;}
+html body.mh-module-theme.mh-transaction .card :is(.price-row,.extra-row,.checkout-note,.gateway-note,.terms-row,.phone-wrap) :is(span,small,div,p,a,label){color:#29394F!important;text-shadow:none!important;}
+html body.mh-module-theme.mh-transaction .card :is(.extra-row,.edit-link,.mh-personal-heading a,.gateway-note,.checkout-note,.terms-row,.policy-link){color:#29394F!important;text-shadow:none!important;}
+html body.mh-module-theme.mh-transaction .card .price-row{border-bottom:1px solid #d6e2ee!important;}
+html body.mh-module-theme.mh-transaction .card .price-row strong[style]{color:#29394F!important;}
+html body.mh-module-theme.mh-transaction .mh-progress .step:is(.done,.current) .num{background:#fff!important;color:#29394F!important;}
+html body.mh-module-theme.mh-transaction .left{background:transparent!important;border:0!important;box-shadow:none!important;padding:0!important;backdrop-filter:none!important;display:flex!important;flex-direction:column;gap:18px;}
+html body.mh-module-theme.mh-transaction .left > .card,html body.mh-module-theme.mh-transaction .left .mh-payment-columns > .card{padding:clamp(16px,2vw,26px)!important;box-sizing:border-box!important;border:1px solid #d6e2ee!important;border-radius:22px!important;min-width:0;}
+html body.mh-module-theme.mh-transaction .mh-payment-columns{gap:18px!important;padding:0!important;border:0!important;align-items:stretch!important;}
+html body.mh-module-theme.mh-transaction .left .mh-confirm-footer{padding:16px!important;}
+html body.mh-module-theme.mh-transaction .mh-confirm-footer .pay-btn{margin:0!important;min-height:48px;}
+html body.mh-module-theme.mh-transaction .mh-confirm-footer .pay-btn:disabled{background:#687c90!important;color:#fff!important;opacity:1!important;}
+html body.mh-module-theme.mh-transaction .card .gateway-note{padding:10px 14px!important;}
+}
+
+/* Accommodation search: light controls on frosted glass, scoped to this form. */
+@media screen {
+html body.mh-module-theme.property-body .mh-property-search {padding:18px 24px!important;background:rgba(195,215,234,.43)!important;border-radius:26px!important;}
+html body.mh-module-theme.property-body .mh-property-search #detailSearchForm {grid-template-columns:1.1fr 1.35fr .8fr auto!important;gap:16px!important;padding:16px 20px!important;background:#f5f8fc!important;border-radius:20px!important;align-items:end!important;}
+html body.mh-module-theme.property-body .mh-property-search #detailSearchForm > label {color:#29394F!important;font-size:12px!important;font-weight:700!important;gap:8px!important;}
+html body.mh-module-theme.property-body .mh-property-search #detailSearchForm :is(.mh-custom-select-trigger,.select-trigger,#searchDateTrigger,select) {background:#fff!important;color:#29394F!important;border:1px solid #c6d4e2!important;border-radius:16px!important;font-size:14px!important;font-weight:500!important;text-shadow:none!important;box-shadow:0 2px 6px #142b4310!important;}
+html body.mh-module-theme.property-body .mh-property-search #detailSearchForm :is(.mh-custom-select-trigger,.select-trigger,#searchDateTrigger) {height:44px!important;min-height:44px!important;}
+html body.mh-module-theme.property-body .mh-property-search #detailSearchForm .stay-date-wrap {height:44px!important;}
+html body.mh-module-theme.property-body .mh-property-search #detailSearchForm .mh-custom-select-menu button {color:#29394F!important;font-size:14px!important;}
+html body.mh-module-theme.property-body .mh-property-search #detailSearchForm > button[type=submit] {height:44px!important;min-width:120px!important;padding:0 24px!important;background:#29394F!important;color:#fff!important;border-radius:999px!important;font-weight:700!important;}
+html body.mh-module-theme.property-body .mh-property-search #detailSearchForm :is(button,select):focus-visible {outline:2px solid #38658c!important;outline-offset:2px!important;}
+@media(max-width:700px){html body.mh-module-theme.property-body .mh-property-search {padding:10px!important;}html body.mh-module-theme.property-body .mh-property-search #detailSearchForm {grid-template-columns:1fr 1fr!important;padding:12px!important;gap:12px!important;}}
+@media(max-width:420px){html body.mh-module-theme.property-body .mh-property-search #detailSearchForm {grid-template-columns:1fr!important;}html body.mh-module-theme.property-body .mh-property-search #detailSearchForm > button {grid-column:1!important;}}
+}

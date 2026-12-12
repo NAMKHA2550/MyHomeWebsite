@@ -1,0 +1,51 @@
+/* MyHome approved monochrome polish; sunset photography remains unchanged */
+:root{--mh-ink:#29394F;--mh-white:#FFFFFF}
+body{font-family:Inter,Arial,sans-serif}
+h1,h2,h3,.result-main h2,.stay-preview h2{font-family:Fraunces,Georgia,serif}
+/* Global form controls: native closed fields + custom opened menus */
+select:not([multiple]),input:not([type=checkbox]):not([type=radio]),textarea,.select-trigger,.mh-select-trigger,.mh-rounded-trigger{border-radius:18px!important}
+.mh-rounded-wrap{position:relative!important;display:block!important;width:100%;min-width:0}
+.mh-rounded-native{position:absolute!important;opacity:0!important;pointer-events:none!important;width:1px!important;height:1px!important;overflow:hidden!important}
+.mh-rounded-trigger{display:flex;align-items:center;justify-content:space-between;gap:8px;width:100%;min-height:44px;padding:10px 14px;border:1px solid #d9dce1;background:#fff;color:#29394F;text-align:left;font:inherit;cursor:pointer}
+.mh-rounded-trigger:focus-visible{outline:2px solid #29394F;outline-offset:2px}
+.mh-rounded-menu{position:absolute;z-index:9999;top:calc(100% + 6px);left:0;right:0;max-height:270px;overflow:auto;overscroll-behavior:contain;background:#fff;border:1px solid #d8d8d8;border-radius:20px;padding:7px;box-shadow:0 12px 32px #0A0F1C30;color:#29394F}
+.mh-rounded-menu[hidden]{display:none!important}
+.mh-rounded-option{display:block;width:100%;border:0;background:#fff;color:#29394F;padding:10px 12px;text-align:left;border-radius:12px;font:inherit;cursor:pointer}
+.mh-rounded-option:hover,.mh-rounded-option:focus-visible,.mh-rounded-option[aria-selected=true]{background:#eeeeee;color:#29394F}
+.mh-select-menu,.select-options{border-radius:20px!important;background:#fff!important;color:#29394F!important;border-color:#d8d8d8!important}
+.mh-select-option:hover,.mh-select-option:focus-visible,.select-options button:hover{background:#ededed!important}
+/* Search page */
+body:has(.results-layout) .results-sidebar .search-side-brand,body:has(.results-layout) .results-sidebar .back-to-home{display:none!important}
+.results-sidebar{padding-top:26px!important;background:#f7f7f7!important}
+.results-sidebar form>h2:first-child{margin-top:0!important}
+.results-layout{padding-top:34px!important;gap:28px!important}
+.result-card{background:#fff!important;border:1px solid #dedede!important;border-radius:23px!important;cursor:pointer}
+.result-card:hover,.result-card:focus-within{border-color:#29394F!important;box-shadow:0 8px 22px #0A0F1C18!important}
+.result-card.selected,.result-card.is-selected,.result-card.active{border-color:#29394F!important}
+.result-perks span,.result-type,.result-main .result-type{background:#f2f2f2!important;color:#29394F!important;border-color:#ddd!important}
+.result-main .room-stock,.result-main .room-stock.low{color:#29394F!important}
+.result-card .result-cta{display:none!important}
+.heart-button,.result-save .heart-button{display:grid!important;place-items:center!important;align-items:center!important;justify-content:center!important;padding:0!important;background:#fff!important;color:#29394F!important;border-radius:50%!important;line-height:1!important;transform:none!important}
+.heart-button svg,.result-save .heart-button svg{display:block!important;margin:auto!important;position:static!important;transform:none!important;flex:none!important}
+.result-save{top:9px!important;right:9px!important;left:auto!important}
+.stay-preview-close{display:grid!important;place-items:center!important;background:#fff!important;color:#29394F!important;border:1px solid #ddd!important;border-radius:50%!important;font-size:27px!important;font-weight:700!important;line-height:1!important;z-index:20!important}
+.stay-preview,.stay-preview-body,.results-sidebar{border-radius:24px!important}
+.results-header .results-main-nav{border-radius:999px!important;background:#ffffff45!important;padding:5px 10px!important;box-shadow:none!important;backdrop-filter:blur(12px)}
+.results-header .results-main-nav a{font-size:12px!important;padding:7px 12px!important;color:#fff!important}
+.results-header .results-main-nav a.active{background:#ffffff33!important;color:#fff!important}
+.results-header .results-brand,.results-header .results-user-nav,.results-header .results-account{color:#fff!important}
+.results-header .results-account{background:#ffffff30!important;color:#fff!important}
+.results-header .currency-trigger{color:#fff!important}
+.results-advert,.results-advert-controls button{border-radius:24px!important}
+/* Auth split-screen: copy on left, form on right, never centered on desktop */
+@media(min-width:761px){
+ body:has(.registration-page) .registration-page,body:has(.page .form-wrap) .page{display:grid!important;grid-template-columns:minmax(0,1fr) minmax(380px,0.9fr)!important;align-items:center!important;gap:clamp(30px,5vw,90px)!important;width:100%!important;max-width:1500px!important;margin:0 auto!important}
+ .registration-page .photo,.page .photo{grid-column:1!important;grid-row:1!important;display:block!important;min-width:0!important}
+ .registration-page .form-wrap,.page .form-wrap{grid-column:2!important;grid-row:1!important;justify-self:end!important;margin:0!important;width:100%!important;max-width:580px!important}
+ .registration-page .photo-copy,.page .photo-copy{left:0!important;text-align:left!important}
+}
+.page .form-wrap,.registration-page .form-wrap{border-radius:28px!important}
+.form-wrap .forgot-link{color:#fff!important}
+/* Keep existing sunset glass colours on auth; remove pink from interface accents */
+body:has(.results-layout) button:not(.heart-button),body:has(.results-layout) a{accent-color:#29394F}
+@media(max-width:760px){.registration-page .form-wrap,.page .form-wrap{margin:0 auto!important}.results-layout{padding-top:20px!important}}

@@ -1,0 +1,287 @@
+.owner-search-bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    gap: 12px;
+    padding: 12px 16px;
+    border: 1px solid #d2dae4;
+    border-radius: 16px;
+    background: #fff;
+    color: #171717;
+}
+
+.owner-search-field label {
+    display: block;
+    margin-bottom: 5px;
+    color: #171717;
+    font-size: .78rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: .02em;
+}
+
+.owner-search-field {
+    position: relative;
+}
+
+.owner-search-label-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+}
+
+.owner-search-field input {
+    box-sizing: border-box;
+    width: 100%;
+    min-height: 42px;
+    padding: 8px 12px;
+    border: 1px solid #afbdcf;
+    border-radius: 10px;
+    background: #fff;
+    color: #171717;
+    font: inherit;
+}
+
+.owner-record-search .owner-search-field {
+    flex: 1 1 240px;
+    min-width: 0;
+}
+
+.owner-record-search .owner-record-search-narrow {
+    flex: 0 1 180px;
+}
+
+.owner-record-search .owner-search-field select {
+    box-sizing: border-box;
+    width: 100%;
+    min-height: 42px;
+    padding: 8px 12px;
+    border: 1px solid #afbdcf;
+    border-radius: 10px;
+    background: #fff;
+    color: #29394f;
+    font: inherit;
+}
+
+.owner-record-search :is(input, select):focus-visible {
+    outline: 2px solid #40536b;
+    outline-offset: 2px;
+}
+
+.owner-record-search .owner-search-clear {
+    display: inline-flex;
+    align-items: center;
+    min-height: 42px;
+    padding-inline: 6px;
+    font-weight: 600;
+}
+
+.owner-invoice-search,
+.guest-booking-search {
+    margin-bottom: 18px;
+}
+
+@media (max-width: 650px) {
+    .owner-record-search .owner-search-field {
+        flex-basis: 100%;
+    }
+
+    .owner-record-search .owner-record-search-narrow {
+        flex: 1 1 140px;
+    }
+}
+
+.owner-search-field input::placeholder {
+    color: #444;
+    opacity: 1;
+}
+
+html body.account-body .owner-search-bar .owner-search-submit {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    min-height: 42px;
+    margin: 0;
+    padding: 0 18px;
+    border: 1px solid #29394f !important;
+    border-radius: 999px;
+    background: #29394f !important;
+    color: #fff !important;
+    font: 700 .92rem Inter, Arial, sans-serif;
+}
+
+html body.account-body .owner-search-bar .owner-search-submit:hover {
+    background: #40536b !important;
+}
+
+.owner-search-bar :is(input, button):focus-visible {
+    outline: 2px solid #40536b;
+    outline-offset: 2px;
+}
+
+.accommodation-search {
+    box-sizing: border-box;
+    margin: 0 0 10px;
+}
+
+.accommodation-search .owner-search-field {
+    flex: 1 1 155px;
+}
+
+.accommodation-search[hidden],
+.ac-grid .ac-card[hidden] {
+    display: none !important;
+}
+
+.owner-notification-search {
+    margin: 0 0 12px;
+}
+
+.owner-notification-search .notification-name-field {
+    flex: 1 1 235px;
+}
+
+.owner-notification-search .owner-search-field {
+    min-width: min(100%, 145px);
+}
+
+.owner-notification-search .owner-search-field:not(.notification-name-field) {
+    flex: 0 1 175px;
+}
+
+.owner-suggestion-controls {
+    position: relative;
+}
+
+.owner-search-bar .owner-suggestion-controls input {
+    padding-inline-end: 44px;
+}
+
+html body.account-body .owner-search-bar .owner-suggestion-controls .mh-name-search-toggle {
+    position: absolute;
+    inset: 1px 1px 1px auto;
+    display: grid;
+    place-items: center;
+    width: 36px;
+    min-height: 0;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    border-radius: 8px;
+    background: #fff !important;
+    color: #29394f !important;
+    cursor: pointer;
+}
+
+.owner-suggestion-controls .mh-name-search-toggle::before {
+    content: "";
+    width: 8px;
+    height: 8px;
+    border: solid currentColor;
+    border-width: 0 2px 2px 0;
+    transform: translateY(-2px) rotate(45deg);
+}
+
+.owner-suggestion-controls .mh-name-search-toggle[aria-expanded="true"]::before {
+    transform: translateY(2px) rotate(225deg);
+}
+
+.owner-search-bar .owner-suggestion-controls .mh-name-search-toggle[hidden],
+.owner-search-suggestions[hidden] {
+    display: none !important;
+}
+
+.owner-search-suggestions {
+    position: absolute;
+    z-index: 20;
+    inset: calc(100% + 4px) 0 auto;
+    box-sizing: border-box;
+    max-height: min(288px, 45vh);
+    overflow: auto;
+    margin: 0;
+    padding: 5px;
+    border: 1px solid #bfcddd;
+    border-radius: 12px;
+    background: #fff;
+    color: #29394f;
+    box-shadow: 0 10px 25px #16294029;
+    list-style: none;
+}
+
+.owner-search-suggestions li {
+    padding: 8px 10px;
+    border-radius: 7px;
+    overflow-wrap: anywhere;
+    cursor: pointer;
+}
+
+.owner-search-suggestions li:is(:hover, [aria-selected="true"]) {
+    background: #e8f0f9;
+}
+
+.owner-search-suggestions small {
+    display: block;
+    margin-top: 2px;
+    color: #4c5e73;
+}
+
+.owner-notification-search-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+}
+
+.owner-notification-search-actions a {
+    color: #171717;
+    text-decoration: underline;
+}
+
+.owner-notification-centre .owner-notification-heading {
+    gap: 8px 14px;
+    margin: 0 0 14px;
+}
+
+.owner-notification-centre .owner-notification-filters {
+    margin: 0;
+}
+
+.owner-notification-centre .owner-notification-search-actions {
+    margin-left: auto;
+}
+
+html body.owner-workspace-2026 .ac-grid .ac-status[data-status="unavailable"] {
+    background: #fff0ef !important;
+    color: #a72630 !important;
+}
+
+.owner-notification-centre .owner-notification-filters a {
+    border: 1px solid #dce4f0;
+    border-radius: 9px;
+    padding: 9px 14px;
+    background: #fff;
+    color: #1b3153;
+    font: 600 .95rem Fraunces, Georgia, serif;
+    text-decoration: none;
+}
+
+.owner-notification-centre .owner-notification-filters a[aria-current="true"] {
+    background: #29394f;
+    border-color: #29394f;
+    color: #fff;
+}
+
+@media (max-width: 700px) {
+    .owner-notification-search .notification-name-field {
+        flex-basis: 100%;
+    }
+
+    .owner-notification-search .owner-search-field:not(.notification-name-field) {
+        flex: 1 1 145px;
+    }
+}

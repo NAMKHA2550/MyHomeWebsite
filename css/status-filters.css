@@ -1,0 +1,33 @@
+.account-page .mh-status-filters {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    width: fit-content;
+    max-width: 100%;
+    box-sizing: border-box;
+    gap: 4px;
+    padding: 6px;
+    margin: 0 0 18px;
+    border: 1px solid #d9e2ec;
+    border-radius: 24px;
+    background: #edf3fa;
+}
+html body.account-body .account-page .mh-status-filters a {
+    display: block;
+    padding: 9px clamp(12px, 1.35vw, 22px);
+    border-radius: 18px;
+    color: #29394f;
+    font-weight: 700;
+    text-decoration: none;
+}
+html body.account-body .account-page .mh-status-filters a:hover {
+    background: #dce7f2;
+}
+html body.account-body .account-page .mh-status-filters a[aria-current="true"] {
+    background: #29394f;
+    color: #fff;
+}
+.account-page .mh-status-filters a:focus-visible {
+    outline: 2px solid #5176a0;
+    outline-offset: 2px;
+}

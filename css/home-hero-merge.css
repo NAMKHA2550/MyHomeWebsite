@@ -1,0 +1,4 @@
+/* Search starts after category cards while keeping a slight overlap with the hero bottom. */
+@media(min-width:761px){.hero{min-height:780px!important;height:auto!important;max-height:none!important}.hero-content{padding-bottom:290px!important}.search-panel{margin-top:-175px!important}}
+@media(max-width:760px){.hero{min-height:750px!important;height:auto!important}.hero-content{padding-bottom:280px!important}.search-panel{margin-top:-165px!important}}
+@media(max-width:480px){.hero{min-height:730px!important}.hero-content{padding-bottom:260px!important}.search-panel{margin-top:-145px!important}}

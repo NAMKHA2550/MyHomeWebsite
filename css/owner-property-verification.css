@@ -1,0 +1,175 @@
+.mh-evidence-counts {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(115px, 1fr));
+    gap: .75rem;
+    margin: 1rem 0;
+}
+
+.mh-evidence-counts > div {
+    padding: .85rem 1rem;
+    background: #edf2f8;
+    color: #29394f;
+    border-radius: 12px;
+}
+
+.mh-evidence-counts dt { font-size: .85rem; }
+.mh-evidence-counts dd { margin: .25rem 0 0; font-size: 1.45rem; font-weight: 700; }
+
+.mh-evidence-search { margin-bottom: .85rem; }
+.mh-evidence-search .owner-search-field { min-width: 0; flex: 1 1 240px; }
+
+.mh-evidence-tabs {
+    display: inline-flex;
+    flex-wrap: wrap;
+    gap: .2rem;
+    max-width: 100%;
+    margin-bottom: 1rem;
+    padding: .3rem;
+    border: 1px solid #dbe3ee;
+    border-radius: 22px;
+    background: #edf2f8;
+}
+
+.mh-evidence-tabs a {
+    padding: .55rem .85rem;
+    border-radius: 99px;
+    color: #29394f;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.mh-evidence-tabs a:hover { background: #dce6f1; }
+.mh-evidence-tabs a[aria-current="page"] { background: #29394f; color: #fff; }
+
+.mh-evidence-overview {
+    --mh-evidence-columns: minmax(0, 1fr) minmax(8.5rem, 20%) minmax(9.25rem, 18%);
+}
+
+.mh-evidence-list { margin: 0; padding: 0; list-style: none; }
+
+.mh-evidence-headings, .mh-evidence-list li {
+    display: grid;
+    grid-template-columns: var(--mh-evidence-columns);
+    align-items: center;
+    gap: .65rem 1rem;
+    padding: .8rem .9rem;
+    overflow-wrap: anywhere;
+}
+
+.mh-evidence-headings {
+    border-radius: 10px 10px 0 0;
+    background: #e8eef5;
+    color: #29394f;
+    font-size: .83rem;
+    font-weight: 700;
+}
+
+.mh-evidence-headings span:last-child { text-align: center; }
+.mh-evidence-list li { min-height: 4.15rem; border-bottom: 1px solid #dbe3ee; }
+.mh-evidence-list li:hover { background: #edf2f855; }
+.mh-evidence-list small { display: block; }
+.mh-evidence-pages a { font-weight: 700; text-decoration: underline; }
+
+.mh-evidence-list .mh-evidence-action {
+    display: block;
+    width: min(100%, 9.75rem);
+    justify-self: center;
+    box-sizing: border-box;
+    padding: .55rem .7rem;
+    border-radius: 99px;
+    text-align: center;
+    background: #29394f;
+    color: #fff;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.mh-evidence-list .mh-evidence-action:hover { background: #40536b; }
+
+.mh-evidence-feedback { margin: .35rem 0 0; }
+.mh-evidence-pages { display: flex; flex-wrap: wrap; gap: 1rem; padding-top: .8rem; }
+
+.mh-evidence-badge {
+    display: inline-flex;
+    width: fit-content;
+    padding: .3rem .65rem;
+    border-radius: 99px;
+    background: #edf1f6;
+    color: #37475d;
+    font-size: .8rem;
+    font-weight: 700;
+}
+
+.mh-evidence-badge[data-evidence-status="approved"] { background: #e0f2e7; color: #18533a; }
+.mh-evidence-badge[data-evidence-status="pending"] { background: #fff0c9; color: #694508; }
+.mh-evidence-badge[data-evidence-status="rejected"] { background: #fce8ea; color: #8b2935; }
+.mh-evidence-card-status { margin: 0 1rem .55rem; }
+
+@media (max-width: 650px) {
+    .mh-evidence-headings { display: none; }
+    .mh-evidence-list li { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); padding-inline: .15rem; }
+    .mh-evidence-list li > div { grid-column: 1 / -1; }
+    .mh-evidence-list .mh-evidence-action { justify-self: end; }
+    .mh-evidence-tabs { border-radius: 15px; }
+}
+
+html body .ac-grid .ac-status[data-status="awaiting-approval"] {
+    background: #fff0c9 !important;
+    color: #694508 !important;
+}
+
+.mh-publication-dialog {
+    box-sizing: border-box;
+    width: min(36rem, calc(100% - 2rem));
+    max-height: calc(100% - 2rem);
+    padding: 1.5rem;
+    border: 1px solid #cbd7e5;
+    border-radius: 18px;
+    background: #fff;
+    color: #29394f;
+}
+
+.mh-publication-dialog::backdrop { background: #14263b78; }
+.mh-publication-dialog h2 { margin: 0 0 .6rem; }
+.mh-publication-dialog dl { margin: 1rem 0; }
+.mh-publication-dialog dl div { display: flex; justify-content: space-between; gap: .7rem; padding: .48rem 0; border-bottom: 1px solid #dbe3ee; }
+.mh-publication-dialog dd { margin: 0; font-weight: 700; text-align: right; }
+.mh-publication-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem; }
+
+.mh-business-fields { min-width: 0; margin: 0; padding: 0; border: 0; }
+.mh-business-fields:disabled :is(input, select, textarea) { opacity: 1; cursor: default; }
+.mh-evidence-picker { max-width: 46rem; margin: 1.25rem 0; }
+.mh-proof-summary, .mh-proof-form { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 1.4rem; }
+.mh-proof-summary { margin: 1.25rem 0; }
+.mh-proof-summary > div, .mh-proof-examples { padding: 1rem 1.2rem; border-radius: 14px; background: #edf2f8; }
+.mh-proof-summary p, .mh-proof-examples p { margin: .35rem 0 0; overflow-wrap: anywhere; }
+.mh-proof-form { align-items: start; margin-top: 1.4rem; }
+.mh-proof-inputs .field + .field { margin-top: 1rem; }
+.mh-proof-inputs small { display: block; margin-top: .45rem; }
+.mh-proof-examples h3 { margin: 0; }
+.mh-proof-examples > div { margin-top: .85rem; }
+.mh-proof-actions { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: center; gap: .6rem; }
+
+@media (max-width: 720px) {
+    .mh-proof-summary, .mh-proof-form { grid-template-columns: 1fr; gap: .9rem; }
+}
+
+/* Override the workspace's shared notice palette for business review states. */
+body.account-body .account-page .mh-business-details .unified-verification-status[data-status="approved"] {
+    background: #e1f1e9 !important;
+    color: #205644 !important;
+}
+
+body.account-body .account-page .mh-business-details .unified-verification-status[data-status="pending"] {
+    background: #fff2ce !important;
+    color: #62460d !important;
+}
+
+body.account-body .account-page .mh-business-details .unified-verification-status[data-status="rejected"] {
+    background: #fbe9eb !important;
+    color: #8b2638 !important;
+}
+
+body.account-body .account-page .mh-business-details .unified-verification-status[data-status] strong {
+    color: inherit !important;
+}

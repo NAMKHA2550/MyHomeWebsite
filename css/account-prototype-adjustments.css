@@ -1,0 +1,8 @@
+/* MyHome 6.4: account prototype visual adjustments only. All original navigation and actions retained. */
+.account-body .sidebar-logo img{filter:none!important;opacity:1!important}
+.account-body .sidebar{background:linear-gradient(180deg,#1c2b48 0%,#29394F 100%)}
+.account-body .account-topbar .account-dashboard-label{font-weight:800!important;background:transparent!important;box-shadow:none!important;border:0!important;color:#29394F!important;padding:0!important;border-radius:0!important}
+.account-body .account-topbar .account-dashboard-label::before,.account-body .account-topbar .account-dashboard-label::after{display:none!important}
+/* Restore original account avatar, edit icons and existing controls; no icon substitutions. */
+.account-body .mini-avatar{overflow:hidden;border-radius:50%}
+.account-body .mini-avatar img{width:100%;height:100%;object-fit:cover}

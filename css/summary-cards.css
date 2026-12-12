@@ -1,0 +1,45 @@
+.summary-card-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
+    margin: 0 0 16px;
+}
+
+.summary-card-grid--four {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.summary-card {
+    min-width: 0;
+    padding: 15px clamp(12px, 1.5vw, 20px);
+    border: 1px solid #d6e0ea;
+    border-radius: 15px;
+    background: #f8fafc;
+    box-shadow: 0 4px 14px #0a1e3219;
+    color: #29394f;
+    font: 400 .8rem/1.4 Inter, Arial, sans-serif;
+    overflow-wrap: anywhere;
+}
+
+.summary-card strong {
+    display: block;
+    margin-top: 5px;
+    font: 700 clamp(1.2rem, 2vw, 1.85rem)/1.2 Inter, Arial, sans-serif;
+    font-variant-numeric: tabular-nums;
+}
+
+@media (max-width: 750px) {
+    .summary-card-grid--four {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 460px) {
+    .summary-card-grid {
+        gap: 8px;
+    }
+
+    .summary-card {
+        padding: 11px;
+    }
+}

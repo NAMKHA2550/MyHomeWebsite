@@ -1,0 +1,38 @@
+.account-page .account-deletion-panel {
+    max-width: 740px;
+}
+
+.account-deletion-form {
+    display: grid;
+    gap: 18px;
+    max-width: 430px;
+}
+
+.account-deletion-form label {
+    display: grid;
+    gap: 4px;
+    font-weight: 700;
+}
+
+html body.account-body .account-page .account-deletion-panel .account-deletion-form button.account-deletion-submit {
+    background: #b42f3d !important;
+    border-color: #b42f3d !important;
+    color: #fff !important;
+}
+
+html body.account-body .account-page .account-deletion-panel .account-deletion-form button.account-deletion-submit:hover {
+    background: #942331 !important;
+    border-color: #942331 !important;
+}
+
+.account-deletion-panel .account-deletion-back {
+    margin-top: 18px;
+}
+
+.account-page .account-deletion-panel .account-deletion-error {
+    padding: 12px 15px;
+    border: 1px solid #e8bbc2;
+    border-radius: 10px;
+    background: #fbe7eb;
+    color: #852938;
+}

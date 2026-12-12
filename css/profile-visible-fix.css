@@ -1,0 +1,8 @@
+/* Loaded LAST from includes/layout.php; limited to account pages */
+.account-body .account-topbar > span:first-child {font-weight:800!important;color:#29394F!important;background:transparent!important;box-shadow:none!important;border:0!important;padding-left:0!important}
+.account-body .account-topbar > span:first-child::before,.account-body .account-topbar > span:first-child::after{display:none!important}
+.account-body .sidebar-logo img{filter:none!important;opacity:1!important}
+.account-body .sidebar{background:linear-gradient(180deg,#1b2a48,#29394F)!important}
+.account-body .sidebar-logo{background:transparent!important}
+.account-body .account-topbar{background:#f3f3f3!important}
+.account-body .account-topbar .owner-explore-link{background:transparent!important;box-shadow:none!important}

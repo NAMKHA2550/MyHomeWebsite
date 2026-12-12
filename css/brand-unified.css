@@ -1,0 +1,6 @@
+/* One house mark and serif wordmark across MyHome. */
+.brand,.detail-brand,.results-brand{font-family:Georgia,'Times New Roman',serif!important;font-weight:700;letter-spacing:0}
+.brand img,.detail-brand img,.results-brand img{object-fit:contain;flex-shrink:0}
+.detail-brand img,.results-brand img{filter:none!important;width:43px!important;height:40px!important}
+.detail-side-brand img,.sidebar-logo img{width:140px!important;height:36px!important;max-width:100%;object-fit:contain;object-position:left center}
+.owner-property-tabs a{background:rgba(23,36,64,.06)!important;color:#29394F!important;border-radius:10px!important;padding:12px 20px!important}

@@ -1,0 +1,35 @@
+/* Homepage and authentication refinement; presentation only. */
+body:has(.hero#home) .hero .hero-sub{color:#29394F!important;text-shadow:none!important;font-weight:600}
+body:has(.hero#home) .hero .hero-sub > span{color:#29394F!important;background:rgba(240,247,255,.88)!important;border:1px solid rgba(16,36,59,.16)!important;border-radius:999px;padding:9px 15px;text-shadow:none!important}
+body:has(.hero#home) .hero .dots > button{color:#29394F!important;background:#edf4fbd9!important;border:1px solid #10243b55!important;font-weight:700}
+body:has(.hero#home) .hero .dots .promo-dot{background:#526d8b!important;border:1px solid #ffffffaa!important}
+body:has(.hero#home) .hero .dots .promo-dot.active{background:#29394F!important}
+body:has(.hero#home) :is(.reveal-track,.reveal-stage,.reveal-backdrop,.reveal-wash){background:linear-gradient(180deg,#202733 0%,#435168 25%,#8492a9 48%,#dce3ed 76%,#c4d1e1 100%)!important}
+body:has(.hero#home) .reveal-copy{color:#101a2d!important;text-shadow:0 1px 12px #ffffff80!important}
+body:has(.hero#home) .reveal-bottom{color:#24364d!important}
+body:has(.hero#home) main.content{background:radial-gradient(ellipse at 55% 45%,#eef2f8 0%,transparent 65%),linear-gradient(180deg,#c4d1e1 0%,#dce3ed 35%,#aabdd3 100%)!important}
+body:has(.hero#home) main.content :is(#offers,.dest-section,.stays-section){background:transparent!important}
+body:has(.hero#home) main.content :is(.section-kicker,.center>p){color:#34465c!important}
+@media(min-width:1000px){body:has(.page .form-wrap) .page{grid-template-columns:minmax(0,1fr) minmax(0,600px)!important;gap:clamp(24px,4vw,60px)!important}body:has(.page .form-wrap) .page .form-wrap{max-width:600px!important;width:100%!important;min-width:0;transform:translateX(clamp(-60px,-4vw,-25px))!important}}
+
+/* White reveal typography only. */
+body:has(.hero#home) .reveal-copy,body:has(.hero#home) .reveal-copy :is(.eyebrow,h2,p,.serif),body:has(.hero#home) .reveal-bottom{color:#fff!important;text-shadow:0 1px 4px #18283e,0 2px 8px #18283e66!important}
+
+/* Authentication readability: scoped to login and registration forms. */
+body:has(.page .form-wrap) .page .form-wrap h2{font-size:clamp(28px,3vw,36px)!important;line-height:1.18!important;overflow-wrap:break-word}
+body:has(.page .form-wrap) .form-wrap :is(.subtitle,.field input:not([type=file]),.field select,.date-trigger,.avatar-control,.mh-select-trigger,.mh-rounded-trigger,.btn,.role-select span,.roles a){font-size:15px!important;line-height:1.45}
+body:has(.page .form-wrap) .form-wrap :is(.field label,.eyebrow,.bottom,.divider,.forgot-link,.toggle,.hint,.password-rules,#password-condition-error){font-size:14px!important;line-height:1.45}
+body:has(.page .form-wrap) .form-wrap .field input::placeholder{font-size:15px!important;color:#eef2f7!important}
+body:has(.page .form-wrap) .form-wrap :is(.field,.password-box){min-width:0}
+body:has(.page .form-wrap) .form-wrap .subtitle{margin-bottom:18px}
+@media(max-width:480px){body:has(.page .form-wrap) .form-wrap :is(.field input:not([type=file]),.field select,.date-trigger,.mh-select-trigger){font-size:16px!important}}
+
+/* Continuous mountain backdrop below the homepage hero. */
+body:has(.hero#home) :is(.reveal-track,.reveal-stage,.reveal-backdrop,.reveal-wash){background:transparent!important}
+body:has(.hero#home) .reveal-track{background:linear-gradient(180deg,#202733 0%,#435168 25%,#8492a9 48%,#dce3ed 76%,#c4d1e1 100%)!important}
+body:has(.hero#home) main.content{background:linear-gradient(rgba(239,245,251,.87),rgba(239,245,251,.87)),url('../assets/approved-kinabalu-summit.png') center/cover fixed no-repeat!important}
+
+/* One uninterrupted lower-homepage gradient, from reveal to footer. */
+body:has(.hero#home) .home-gradient-flow{background:linear-gradient(180deg,#202733 0%,#435168 10%,#8492a9 23%,#dce3ed 40%,#e8edf4 60%,#c4d1e1 100%)!important;display:flow-root;position:relative}
+body:has(.hero#home) .home-gradient-flow :is(.reveal-track,.reveal-stage,.reveal-backdrop,.reveal-wash,main.content,#offers,.dest-section,.stays-section){background:transparent!important}
+body:has(.hero#home) .home-gradient-flow main.content{border-radius:0!important;margin-top:0!important}

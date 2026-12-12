@@ -1,0 +1,118 @@
+/* Visual theme only. No sizing, positioning, visibility or interaction rules. */
+:root{--summit-photo:url('../assets/approved-kinabalu-summit.png');--summit-ink:#29394F;--summit-nav:rgba(41,57,79,.76);--summit-border:rgba(255,255,255,.40);--summit-glass:rgba(28,48,70,.58);--summit-paper:rgba(248,251,255,.94)}
+body:has(.hero#home) .hero#home{background-image:var(--summit-photo)!important;background-attachment:scroll!important;filter:none!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+body:has(.hero#home) .hero#home .top{background:transparent!important;box-shadow:none!important;border:0!important;backdrop-filter:none!important}
+body:has(.hero#home) .hero#home .top .nav,body:has(.form-wrap) .header .nav{background:rgba(255,255,255,.17)!important;border-color:var(--summit-border)!important;backdrop-filter:blur(10px)}
+body:has(.form-wrap){background:var(--summit-photo) center/cover fixed no-repeat!important;filter:none!important}
+body:has(.form-wrap) .form-wrap,body:has(.hero#home) .search-panel{background:linear-gradient(135deg,rgba(255,255,255,.18),rgba(255,255,255,.07)),var(--summit-glass)!important;backdrop-filter:blur(16px)!important;-webkit-backdrop-filter:blur(16px)!important;border-color:var(--summit-border)!important}
+body.account-body{background:var(--summit-photo) center/cover fixed no-repeat!important;--mh-cream:transparent;--mh-navy:#29394F;--mh-muted:#526479;--mh-border:#d6e0eb}
+html body.account-body .account-layout,html body.account-body .account-content,html body.account-body .account-page{background:transparent!important}
+html body.account-body .sidebar,html body.account-body .account-topbar{background:var(--summit-nav)!important;color:#fff!important;border-color:var(--summit-border)!important;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+html body.account-body .sidebar :is(a,summary,button,.sidebar-caption,.owner-nav-chevron),html body.account-body .account-topbar :is(a,button,.muted){color:#fff!important}
+html body.account-body .sidebar a.active{background:rgba(151,190,229,.35)!important;color:white!important;border-color:var(--summit-border)!important}
+html body.account-body .owner-proto-toplinks{background:rgba(255,255,255,.12)!important;border-color:var(--summit-border)!important}
+html body.account-body .page-intro :is(h1,p,.section-kicker),html body.account-body .unified-page-heading :is(h1,p,span){color:#fff!important;text-shadow:0 1px 5px #29394F,0 1px 2px #29394F}
+/* Dense data, charts, messages and tables retain dark text on light glass. */
+html body.account-body .account-page :is(.panel,.unified-profile-card,.owner-settings-card,.customer-card,.settings-card,.customer-panel,.info-card){background:var(--summit-paper)!important;border-color:var(--summit-border)!important;box-shadow:0 4px 18px rgba(41,57,79,.12)!important;color:var(--summit-ink);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+html body.account-body .account-page :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]),select,textarea){border-color:#b5c5d5!important;color:#29394F;background-color:rgba(255,255,255,.86)!important}
+html body.account-body .account-page :is(input,textarea)::placeholder{color:#526479}
+html body.account-body .account-page select option{background:#fff;color:#29394F}
+html body.account-body .account-page :is(.panel,.settings-card) :is(h1,h2,h3){color:#29394F}
+/* Search and property pages retain light reading surfaces and original photos. */
+body:has(.shell .filters) .hero{background-image:linear-gradient(rgba(41,57,79,.25),rgba(41,57,79,.25)),var(--summit-photo)!important;background-size:cover!important;background-position:center!important}
+body:has(.shell .filters) .shell,body.property-body{background-color:#edf3f9!important}
+body:has(.shell .filters) :is(.filters,.stay,.preview),body.property-body :is(.space-card,.stay-summary,.property-facts,.mh-package-row,.detail-review){background-color:var(--summit-paper)!important;border-color:#d0dce8!important;box-shadow:0 4px 16px rgba(41,57,79,.09)}
+body.property-body .property-nav{background:rgba(41,57,79,.68)!important;backdrop-filter:blur(12px)!important}
+body:has(.booking-layout),body.mh-success{background:linear-gradient(rgba(41,57,79,.16),rgba(41,57,79,.16)),var(--summit-photo) center/cover fixed no-repeat!important}
+body .mh-unified-header.mh-mountain,body .header.mh-checkout-hero{background-image:linear-gradient(rgba(41,57,79,.30),rgba(41,57,79,.30)),var(--summit-photo)!important}
+body:has(.booking-layout) :is(.booking-card,.summary-card),body.mh-success .layout>.card:first-child{border-color:var(--summit-border)!important;backdrop-filter:blur(14px)!important}
+body:has(.otp-boxes),body:has(.wrap .card .symbol){background:linear-gradient(rgba(41,57,79,.18),rgba(41,57,79,.18)),var(--summit-photo) center/cover fixed no-repeat!important}
+body:has(.otp-boxes) .card,body:has(.wrap .card .symbol) .card{background:var(--summit-paper)!important;color:var(--summit-ink);border-color:var(--summit-border)!important;backdrop-filter:blur(14px)}
+/* Password recovery: same translucent glass as approved authentication pages. */
+html body:has(.wrap .card .symbol) .wrap .card{background:linear-gradient(145deg,rgba(255,255,255,.23),rgba(255,255,255,.08)),rgba(15,35,55,.62)!important;color:#fff!important;border:1px solid rgba(255,255,255,.45)!important;backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);--gold:#fff;--muted:#fff}
+body:has(.wrap .card .symbol) .card :is(h1,.description,.hint,.timer,.back a,.symbol,label,small){color:#fff!important}
+body:has(.wrap .card .symbol) .card :is(.field input,.digits input){background:rgba(255,255,255,.16)!important;color:#fff!important;border-color:rgba(255,255,255,.5)!important;border-radius:15px}
+body:has(.wrap .card .symbol) .card input::placeholder{color:#e4e9ef!important}
+body:has(.wrap .card .symbol) .card .btn:not(.secondary){background:#fff!important;color:#29394F!important;border-radius:999px}
+body:has(.wrap .card .symbol) .card .symbol{border-color:rgba(255,255,255,.5)!important}
+
+/* Customer workspace only: approved summit glass palette. */
+html body.account-body.customer-workspace-2026{--cg-nav:rgba(41,57,79,.78);--cg-panel:linear-gradient(135deg,rgba(255,255,255,.19),rgba(255,255,255,.07)),rgba(41,57,79,.76);--cg-line:rgba(255,255,255,.42);--cg-muted:#e0e9f3;color:#fff!important;background:var(--summit-photo) center/cover fixed no-repeat!important}
+html body.account-body.customer-workspace-2026 :is(.sidebar,.account-topbar){background:var(--cg-nav)!important;border:1px solid var(--cg-line)!important;backdrop-filter:blur(14px)!important;-webkit-backdrop-filter:blur(14px)!important;color:#fff!important}
+html body.account-body.customer-workspace-2026 .account-topbar{border-radius:24px!important}
+html body.account-body.customer-workspace-2026 .sidebar :is(a.active,a:hover,summary:hover){background:rgba(151,190,229,.32)!important;color:#fff!important}
+html body.account-body.customer-workspace-2026 .topbar-actions>div:last-child :is(strong,small),html body.account-body.customer-workspace-2026 .currency-trigger{color:#fff!important}
+html body.account-body.customer-workspace-2026 .owner-bell{background:rgba(255,255,255,.16)!important;color:#fff!important;border-color:var(--cg-line)!important}
+html body.account-body.customer-workspace-2026 .owner-bell svg{fill:currentColor!important;color:#fff!important}
+html body.account-body.customer-workspace-2026 .mini-avatar{background:#456584!important;color:#fff!important}
+html body.account-body.customer-workspace-2026 .account-page :is(.customer-owner-greeting,.page-intro,.unified-page-heading,.compare-heading,.wa-heading,.mh-help-section-heading){color:#fff!important;text-shadow:0 1px 4px #29394F,0 1px 8px #29394F}
+html body.account-body.customer-workspace-2026 .account-page :is(.customer-owner-greeting,.page-intro,.unified-page-heading,.compare-heading,.wa-heading,.mh-help-section-heading) :is(h1,h2,p,span){color:#fff!important}
+html body.account-body.customer-workspace-2026 .account-page :is(.panel,.customer-card,.customer-panel,.unified-profile-card,.owner-settings-card,.settings-card,.info-card,.bh-panel,.bh-card,.mh-payment-panel,.mh-payment-row,.rs-card,.rs-stat,.journey-panel,.journey-summary,.stay-card,.ac-card,.compare-choice-body,.compare-table-wrap,.wa-list-panel,.wa-conversation,.wa-new-chat,.mh-help-hero,.mh-help-topic,.mh-help-panel,.mh-help-hero-aside){background:var(--cg-panel)!important;color:#fff!important;border:1px solid var(--cg-line)!important;box-shadow:0 4px 18px rgba(41,57,79,.14)!important;backdrop-filter:blur(16px)!important;-webkit-backdrop-filter:blur(16px)!important}
+html body.account-body.customer-workspace-2026 .account-page :is(.panel,.customer-card,.customer-panel,.unified-profile-card,.owner-settings-card,.settings-card,.info-card,.bh-panel,.bh-card,.mh-payment-panel,.mh-payment-row,.rs-card,.rs-stat,.journey-panel,.journey-summary,.stay-card,.ac-card,.compare-choice-body,.compare-table-wrap,.wa-list-panel,.wa-conversation,.wa-new-chat,.mh-help-hero,.mh-help-topic,.mh-help-panel,.mh-help-hero-aside) :is(h1,h2,h3,h4,label,strong,.customer-row,.customer-draft-empty,.customer-muted,.muted,.bh-muted,.mh-muted,.rs-muted,.journey-muted,.unified-profile-user span,.mh-payment-name,.mh-payment-amount,.bh-title,.bh-property,.rs-row,.wa-chat-info strong,.wa-property-name,.wa-preview,.wa-chat-meta,.wa-empty-list,.mh-help-topic-category,.mh-help-topic-link){color:#fff!important}
+html body.account-body.customer-workspace-2026 .account-page :is(.panel,.customer-card,.customer-panel,.unified-profile-card,.owner-settings-card,.settings-card,.info-card,.bh-panel,.bh-card,.mh-payment-panel,.mh-payment-row,.rs-card,.rs-stat,.journey-panel,.journey-summary,.stay-card,.ac-card,.compare-choice-body,.compare-table-wrap,.wa-list-panel,.wa-conversation,.wa-new-chat,.mh-help-hero,.mh-help-topic,.mh-help-panel,.mh-help-hero-aside) :is(p,small){color:var(--cg-muted)!important}
+html body.account-body.customer-workspace-2026 .account-page :is(.panel,.customer-card,.customer-panel,.unified-profile-card,.owner-settings-card,.settings-card,.info-card,.bh-panel,.bh-card,.mh-payment-panel,.mh-payment-row,.rs-card,.rs-stat,.journey-panel,.journey-summary,.stay-card,.ac-card,.compare-choice-body,.compare-table-wrap,.wa-list-panel,.wa-conversation,.wa-new-chat,.mh-help-hero,.mh-help-topic,.mh-help-panel,.mh-help-hero-aside) :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]),select,textarea){background:rgba(255,255,255,.16)!important;color:#fff!important;border-color:var(--cg-line)!important;color-scheme:dark}
+html body.account-body.customer-workspace-2026 .account-page :is(.panel,.customer-card,.customer-panel,.unified-profile-card,.owner-settings-card,.settings-card,.info-card,.bh-panel,.bh-card,.mh-payment-panel,.mh-payment-row,.rs-card,.rs-stat,.journey-panel,.journey-summary,.stay-card,.ac-card,.compare-choice-body,.compare-table-wrap,.wa-list-panel,.wa-conversation,.wa-new-chat,.mh-help-hero,.mh-help-topic,.mh-help-panel,.mh-help-hero-aside) :is(input,textarea)::placeholder{color:#e0e9f3!important}
+html body.account-body.customer-workspace-2026 .account-page :is(.panel,.customer-card,.customer-panel,.unified-profile-card,.owner-settings-card,.settings-card,.info-card,.bh-panel,.bh-card,.mh-payment-panel,.mh-payment-row,.rs-card,.rs-stat,.journey-panel,.journey-summary,.stay-card,.ac-card,.compare-choice-body,.compare-table-wrap,.wa-list-panel,.wa-conversation,.wa-new-chat,.mh-help-hero,.mh-help-topic,.mh-help-panel,.mh-help-hero-aside) select option{background:#17334e!important;color:#fff!important}
+html body.account-body.customer-workspace-2026 .account-page :is(.panel,.customer-card,.customer-panel,.unified-profile-card,.owner-settings-card,.settings-card,.info-card,.bh-panel,.bh-card,.mh-payment-panel,.mh-payment-row,.rs-card,.rs-stat,.journey-panel,.journey-summary,.stay-card,.ac-card,.compare-choice-body,.compare-table-wrap,.wa-list-panel,.wa-conversation,.wa-new-chat,.mh-help-hero,.mh-help-topic,.mh-help-panel,.mh-help-hero-aside) :is(.button:not(.danger),.unified-photo-btn,.customer-settings-save,.mh-help-search button){background:#fff!important;color:#29394F!important;border-color:#fff!important}
+html body.account-body.customer-workspace-2026 .account-page :is(.panel,.customer-card,.customer-panel,.unified-profile-card,.owner-settings-card,.settings-card,.info-card,.bh-panel,.bh-card,.mh-payment-panel,.mh-payment-row,.rs-card,.rs-stat,.journey-panel,.journey-summary,.stay-card,.ac-card,.compare-choice-body,.compare-table-wrap,.wa-list-panel,.wa-conversation,.wa-new-chat,.mh-help-hero,.mh-help-topic,.mh-help-panel,.mh-help-hero-aside) :is(.button.secondary,.customer-draft-quick a,.owner-settings-tab,.journey-select,.wa-chat-row){background:rgba(255,255,255,.12)!important;color:#fff!important;border-color:var(--cg-line)!important}
+html body.account-body.customer-workspace-2026 .account-page :is(.panel,.customer-card,.customer-panel,.unified-profile-card,.owner-settings-card,.settings-card,.info-card,.bh-panel,.bh-card,.mh-payment-panel,.mh-payment-row,.rs-card,.rs-stat,.journey-panel,.journey-summary,.stay-card,.ac-card,.compare-choice-body,.compare-table-wrap,.wa-list-panel,.wa-conversation,.wa-new-chat,.mh-help-hero,.mh-help-topic,.mh-help-panel,.mh-help-hero-aside) :is(.customer-row a,.owner-settings-note,.wa-back,.wa-refresh){color:#fff!important}
+html body.account-body.customer-workspace-2026 .account-page :is(.wa-shell){--wa-navy:#fff;--wa-muted:#e0e9f3;--wa-line:rgba(255,255,255,.35);--wa-cream:#e8eef5}
+html body.account-body.customer-workspace-2026 .account-page :is(.wa-conversation-head,.wa-compose,.wa-composer){background:#284760!important;color:#fff!important}
+/* Keep message bubbles, receipts, status indicators and modal reading surfaces legible. */
+html body.account-body.customer-workspace-2026 .account-page :is(.wa-history,.receipt,.bh-dialog,.mh-modal-box,.compare-table){color:#29394F!important}
+html body.account-body.customer-workspace-2026 .account-page :is(.wa-history,.receipt,.bh-dialog,.mh-modal-box,.compare-table) :is(h1,h2,h3,p,small,strong,label,td,th){color:#29394F!important}
+html body.account-body.customer-workspace-2026 .account-page .compare-table{background:#f4f7fa!important}
+html body.account-body.customer-workspace-2026 .account-page :is(.error,.message,.note,.mh-notice,.bh-warning,.unified-verification-status){color:#29394F!important;background:#eef4fa!important}
+html body.account-body.customer-workspace-2026 .account-page :is(.error,.message,.note,.mh-notice,.bh-warning,.unified-verification-status) :is(p,strong,small){color:#29394F!important}
+
+/* Customer-only final palette; high specificity overrides legacy page-local themes. */
+html body.account-body.customer-workspace-2026.owner-workspace-2026{--cg-nav:rgba(41,57,79,.82);--cg-panel:linear-gradient(135deg,rgba(255,255,255,.17),rgba(255,255,255,.08)),rgba(39,48,60,.56);--cg-line:rgba(255,255,255,.40);--cg-muted:#f0f4f8;background:var(--summit-photo) center/cover fixed no-repeat!important;color:#fff!important}
+html body.account-body.customer-workspace-2026.owner-workspace-2026 #bh-background{background:var(--summit-photo) center/cover fixed no-repeat!important}
+html body.account-body.customer-workspace-2026.owner-workspace-2026 :is(.account-layout,.account-content,.account-page,.page-intro){background:transparent!important;color:#fff!important}
+html body.account-body.customer-workspace-2026.owner-workspace-2026 .account-layout :is(.sidebar,.account-topbar){background:var(--cg-nav)!important;color:#fff!important;border-color:var(--cg-line)!important;backdrop-filter:blur(14px)!important}
+html body.account-body.customer-workspace-2026.owner-workspace-2026 .account-layout .sidebar :is(a,button,summary,span,small,strong,.sidebar-caption){color:#fff!important;text-shadow:none!important}
+html body.account-body.customer-workspace-2026.owner-workspace-2026 .account-layout .sidebar .sidebar-logo img{filter:brightness(0) invert(1)!important}
+html body.account-body.customer-workspace-2026.owner-workspace-2026 .account-layout .sidebar :is(a.active,a:hover,summary:hover,button:hover){background:rgba(255,255,255,.23)!important;color:#fff!important}
+html body.account-body.customer-workspace-2026.owner-workspace-2026 .account-topbar :is(a,button,strong,small,span){color:#fff!important}
+html body.account-body.customer-workspace-2026.owner-workspace-2026 .account-topbar :is(nav,.topbar-nav,.topbar-links,.topbar-tabs,.topbar-pill,.nav-pill,.topbar-actions button,.topbar-actions a){background:rgba(255,255,255,.12)!important;border-color:var(--cg-line)!important}
+html body.account-body.customer-workspace-2026.owner-workspace-2026 .account-page :is(.bh-panel,.mh-payment-panel,.customer-panel,.customer-card,.panel,.unified-profile-card,.settings-card,.rs-card,.journey-panel,.ac-card,.wa-list-panel,.wa-conversation){background:var(--cg-panel)!important;color:#fff!important;border-color:var(--cg-line)!important;backdrop-filter:blur(18px)!important}
+html body.account-body.customer-workspace-2026.owner-workspace-2026 .account-page :is(.bh-card,.mh-payment-row,.bh-policy){background:rgba(255,255,255,.08)!important;color:#fff!important;border-color:var(--cg-line)!important;backdrop-filter:none!important;box-shadow:none!important}
+html body.account-body.customer-workspace-2026.owner-workspace-2026 .account-page :is(.bh-card,.mh-payment-row,.bh-policy) :is(h3,p,small,strong,summary,.bh-booking-id,.mh-payment-name,.mh-payment-amount){color:#fff!important}
+html body.account-body.customer-workspace-2026.owner-workspace-2026 .account-page .bh-filters{background:rgba(255,255,255,.12)!important;border-color:var(--cg-line)!important}
+html body.account-body.customer-workspace-2026.owner-workspace-2026 .account-page .bh-filters button{color:#fff!important;background:transparent!important}
+html body.account-body.customer-workspace-2026.owner-workspace-2026 .account-page .bh-filters button:is([aria-pressed=true],.active){background:#fff!important;color:#29394F!important}
+html body.account-body.customer-workspace-2026.owner-workspace-2026 .account-page :is(.bh-card .bh-btn,.mh-payment-actions .mh-btn){background:transparent!important;color:#fff!important;border-color:rgba(255,255,255,.65)!important}
+html body.account-body.customer-workspace-2026.owner-workspace-2026 .account-page :is(.bh-card .bh-btn,.mh-payment-actions .mh-btn):hover{background:rgba(255,255,255,.2)!important}
+html body.account-body.customer-workspace-2026.owner-workspace-2026 .account-page .bh-card .bh-btn.delete{color:#ffd4d4!important}
+html body.account-body.customer-workspace-2026.owner-workspace-2026 .account-page .bh-card .bh-stay-btn:disabled{color:#d2d9e2!important;background:rgba(255,255,255,.08)!important}
+html body.account-body.customer-workspace-2026.owner-workspace-2026 .account-page :is(.bh-card-head,.bh-card-facts,.bh-booking-id){border-color:var(--cg-line)!important}
+html body.account-body.customer-workspace-2026.owner-workspace-2026 .account-page :is(.page-intro,.customer-owner-greeting,.unified-page-heading) :is(h1,p,.section-kicker){color:#fff!important;text-shadow:0 1px 4px #29394F!important}
+@media print{html body.account-body.customer-workspace-2026.owner-workspace-2026{background:#fff!important;color:#29394F!important}}
+
+/* Refined customer booking hierarchy and contrast; existing layout and actions retained. */
+html body.account-body.customer-workspace-2026.owner-workspace-2026{--cg-muted:#f0f4f8;--cg-panel:linear-gradient(145deg,rgba(255,255,255,.14),rgba(255,255,255,.04)),rgba(30,39,51,.72)}
+html body.account-body.customer-workspace-2026.owner-workspace-2026 .account-layout aside.sidebar{background:var(--cg-nav)!important;color:#fff!important;border-color:var(--cg-line)!important}
+html body.account-body.customer-workspace-2026.owner-workspace-2026 .account-layout aside.sidebar .sidebar-logo img{filter:brightness(0) invert(1)!important}
+html body.account-body.customer-workspace-2026.owner-workspace-2026 .account-page .bh-panel:not(.bh-policy){padding:clamp(16px,2vw,26px)!important;box-sizing:border-box}
+html body.account-body.customer-workspace-2026.owner-workspace-2026 .account-page .bh-panel>.bh-muted{margin:0 0 20px!important;color:#fff!important}
+html body.account-body.customer-workspace-2026.owner-workspace-2026 .account-page .bh-cards{gap:18px!important}
+html body.account-body.customer-workspace-2026.owner-workspace-2026 .account-page .bh-panel .bh-card{background:rgba(15,27,42,.35)!important;padding:clamp(16px,1.7vw,24px)!important;border-color:rgba(255,255,255,.35)!important;box-shadow:none!important}
+html body.account-body.customer-workspace-2026.owner-workspace-2026 .account-page .bh-card-facts{gap:14px!important;align-items:start}
+html body.account-body.customer-workspace-2026.owner-workspace-2026 .account-page .bh-card-facts small{color:#e2e8f0!important;opacity:1!important}
+html body.account-body.customer-workspace-2026.owner-workspace-2026 .account-page .bh-card-facts strong{color:#fff!important;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+html body.account-body.customer-workspace-2026.owner-workspace-2026 .account-page .bh-filters{margin-bottom:20px!important;max-width:100%;flex-wrap:wrap}
+html body.account-body.customer-workspace-2026.owner-workspace-2026 .account-page .bh-card .bh-btn:not(.delete),html body.account-body.customer-workspace-2026.owner-workspace-2026 .account-page .mh-payment-actions .mh-btn{background:#fff!important;color:#29394F!important;border-color:#fff!important}
+html body.account-body.customer-workspace-2026.owner-workspace-2026 .account-page .bh-card .bh-btn:not(.delete):hover,html body.account-body.customer-workspace-2026.owner-workspace-2026 .account-page .mh-payment-actions .mh-btn:hover{background:#e2e8f0!important;color:#29394F!important}
+html body.account-body.customer-workspace-2026.owner-workspace-2026 .account-page .bh-card .bh-pill[data-state=confirmed]{background:#b8ebcb!important;color:#153e29!important}
+html body.account-body.customer-workspace-2026.owner-workspace-2026 .account-page .mh-payment-panel{padding:clamp(16px,2vw,26px)!important;box-sizing:border-box}
+html body.account-body.customer-workspace-2026.owner-workspace-2026 .account-page .mh-payment-panel .mh-payment-row{background:rgba(15,27,42,.35)!important}
+html body.account-body.customer-workspace-2026.owner-workspace-2026 .account-page :is(.bh-dialog,.mh-modal-box) :is(input,textarea,select){background:#fff!important;color:#29394F!important;color-scheme:light}
+html body.account-body.customer-workspace-2026.owner-workspace-2026 .account-page :is(.bh-dialog,.mh-modal-box) :is(input,textarea)::placeholder{color:#526479!important}
+
+@media screen {
+/* Shared account shell is already themed; only module-specific surfaces. */
+html body.account-body .account-page :is(.ac-form .panel,.ac-card,.mh-growth .panel,.mh-impact-card,.mh-recommendation,.mh-view-card,.room-editor,.customer-panel:has(.customer-row)){background:#f5f7fa!important;color:#29394F!important;border-radius:22px!important;border-color:#d6e0eb!important}
+html body.account-body .account-page :is(.ac-form .panel,.mh-growth .panel,.mh-view-card) :is(label,h2,h3,.muted,.mh-view-label,.mh-view-value){color:#29394F!important}
+html body.account-body .account-page :is(.room-table-scroll,.mh-summary-track,.mh-impact-card,.mh-view-field){border-radius:16px!important}
+
+}

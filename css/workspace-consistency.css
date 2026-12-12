@@ -1,0 +1,28 @@
+/* Unified visual language for owner and customer workspaces. Loaded last. */
+.account-body{--mh-navy:#29394F;--mh-muted:#7c8aa3;--mh-border:#e5e9ef;--mh-cream:#faf7f2;--mh-orange:#e96a46}
+.account-body .account-content{min-width:0;background:var(--mh-cream)}
+.account-body .account-page{max-width:1440px;margin:0 auto;padding:36px clamp(20px,3.2vw,52px) 64px;min-width:0}
+.account-body .page-intro{margin:0 0 26px}
+.account-body .page-intro .section-kicker,.account-body .unified-page-heading>span,.account-body .customer-draft-kicker{display:block;color:var(--mh-orange);font-family:Arial,sans-serif;font-size:11px;font-weight:800;letter-spacing:1.4px;text-transform:uppercase}
+.account-body .page-intro h1,.account-body .unified-page-heading h1{font-family:Arial,sans-serif;font-weight:800;letter-spacing:-.035em;font-size:clamp(27px,2.4vw,35px);line-height:1.2;margin:8px 0 6px;color:var(--mh-navy)}
+.account-body .page-intro p,.account-body .unified-page-heading p,.account-body .customer-draft-sub{font-family:Arial,sans-serif;font-size:14px;line-height:1.6;color:var(--mh-muted);margin:0}
+.account-body .unified-page-heading{margin:0 0 24px}
+.account-body .customer-draft-title{font-family:Arial,sans-serif;font-size:clamp(27px,2.4vw,35px);font-weight:800;letter-spacing:-.035em;margin:8px 0 6px;color:var(--mh-navy)}
+.account-body .customer-draft-sub{margin:0 0 25px}
+.account-body .customer-panel,.account-body .customer-card,.account-body .unified-profile-card,.account-body .owner-settings-card,.account-body .panel{background:#fff;border:1px solid var(--mh-border);border-radius:16px;box-shadow:0 4px 18px rgba(25,39,67,.035)}
+.account-body .customer-panel,.account-body .unified-profile-card{padding:clamp(18px,2.1vw,30px)}
+.account-body .customer-panel h2,.account-body .unified-profile-card h2{font-size:20px;line-height:1.3;color:var(--mh-navy);margin-top:0}
+.account-body .customer-card-grid,.account-body .customer-draft-columns,.account-body .unified-form-grid,.account-body .customer-settings-grid{min-width:0}
+.account-body .customer-card-grid>* ,.account-body .customer-draft-columns>*,.account-body .unified-form-grid>*,.account-body .customer-settings-grid>*{min-width:0}
+.account-body .customer-card{padding:22px 20px;min-height:125px}
+.account-body .customer-card small{display:block;color:var(--mh-muted);font-size:13px;margin-bottom:10px}
+.account-body .customer-card strong{color:var(--mh-navy);font-family:Arial,sans-serif;font-size:29px;line-height:1.25}
+.account-body .customer-settings-tabs button,.account-body .owner-settings-tabs button{font-family:Arial,sans-serif;font-weight:650}
+.account-body input,.account-body select,.account-body textarea{max-width:100%;box-sizing:border-box}
+.account-body .sidebar{overflow:hidden}
+.account-body .sidebar .side-links{overflow-y:auto;min-height:0;scrollbar-width:thin}
+.account-body .sidebar .sidebar-bottom{flex-shrink:0}
+.account-body .account-topbar{min-height:58px}
+@media(max-width:1100px){.account-body .customer-card-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.account-body .customer-draft-columns{grid-template-columns:1fr}}
+@media(max-width:720px){.account-body .account-page{padding:24px 16px 44px}.account-body .customer-settings-grid,.account-body .unified-form-grid{grid-template-columns:1fr}.account-body .customer-draft-quick{grid-template-columns:repeat(2,minmax(0,1fr))}.account-body .customer-card-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:420px){.account-body .customer-card-grid,.account-body .customer-draft-quick{grid-template-columns:1fr}}

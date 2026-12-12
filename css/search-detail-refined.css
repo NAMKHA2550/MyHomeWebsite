@@ -1,0 +1,235 @@
+/* Scoped visual-only refinement for search and property detail. */
+@media screen {
+html body.mh-module-theme:is(.property-body,:has(.shell .filters)){background: url('../assets/approved-kinabalu-summit.png') center center / cover fixed no-repeat!important;color:#29394F!important;}
+html body.mh-module-theme:has(.shell .filters) .hero{background:transparent!important;background-image:none!important;}
+html body.mh-module-theme:has(.shell .filters) .hero .nav,html body.mh-module-theme.property-body .property-nav{background:rgba(41,57,79,.94)!important;border:1px solid #ffffff55!important;border-radius:24px!important;margin:10px clamp(12px,2.5vw,40px)!important;width:auto!important;box-shadow:0 5px 18px #10243b30!important;}
+html body.mh-module-theme :is(.nav-right,.detail-top-account) :is(a,button,span,strong){color:#fff!important;}
+html body.mh-module-theme:has(.shell .filters) main.shell,html body.mh-module-theme.property-body main.property-main{background:rgba(195,215,234,.43)!important;backdrop-filter:blur(12px)!important;-webkit-backdrop-filter:blur(12px)!important;border:1px solid #ffffffa0!important;border-radius:28px!important;width:auto!important;max-width:none!important;margin:12px clamp(12px,2.5vw,40px) 28px!important;padding:clamp(14px,2vw,28px)!important;box-sizing:border-box!important;}
+html body.mh-module-theme:has(.shell .filters) :is(.filters,.stay,.preview,.promo),html body.mh-module-theme.property-body :is(.property-content>section,.stay-summary,.summary-reviews,.property-footer){background:#f5f8fc!important;color:#29394F!important;border:1px solid #d6e2ee!important;border-radius:22px!important;box-shadow:0 5px 18px #142b431a!important;}
+html body.mh-module-theme:has(.shell .filters) .results{background:transparent!important;}
+html body.mh-module-theme:has(.shell .filters) .result-top{color:#fff!important;text-shadow:0 1px 5px #29394F!important;}
+html body.mh-module-theme:has(.shell .filters) .result-top :is(h1,h2,h3,strong){color:#fff!important;}
+html body.mh-module-theme.property-body .property-title,html body.mh-module-theme.property-body .property-title :is(h1,a,p,span,.rating-link),html body.mh-module-theme.property-body .breadcrumbs{color:#fff!important;text-shadow:0 1px 5px #29394F!important;}
+html body.mh-module-theme.property-body .property-title .detail-heart{color:#29394F!important;background:#fff!important;border-radius:50%!important;text-shadow:none!important;}
+html body.mh-module-theme.property-body .mh-photo-grid{background:#f5f8fc!important;border:1px solid #d6e2ee!important;border-radius:22px!important;padding:12px!important;box-sizing:border-box!important;}
+html body.mh-module-theme.property-body :is(.property-hero,.mh-photo-mosaic,.mh-room-image){border-radius:16px!important;}
+html body.mh-module-theme.property-body :is(.property-facts,.mh-package-row,.space-card,.detail-review){background:#eaf1f8!important;border-radius:16px!important;color:#29394F!important;}
+html body.mh-module-theme.property-body .mh-property-search{background:rgba(195,215,234,.38)!important;border:1px solid #ffffffa0!important;border-radius:24px!important;backdrop-filter:blur(12px)!important;}
+html body.mh-module-theme:has(.shell .filters) .filters :is(select,.select-trigger,input:not([type=checkbox]):not([type=radio]):not([type=hidden])),html body.mh-module-theme.property-body .mh-property-search :is(select,input:not([type=hidden]),.mh-search-date){border-radius:14px!important;}
+html body.mh-module-theme:has(.shell .filters) .filters :is(h2,label,.field),html body.mh-module-theme:has(.shell .filters) .stay :is(.stay-info,.price,.subtle,.specs){color:#29394F!important;}
+@media(max-width:600px){html body.mh-module-theme:has(.shell .filters) main.shell,html body.mh-module-theme.property-body main.property-main{margin:8px!important;padding:10px!important;border-radius:18px!important;}}
+}
+
+/* Shared palette for the search bars on Stays and accommodation details. */
+:is(.mh-name-search, .mh-detail-search) {
+    --mh-search-surface: #29394faa;
+    --mh-search-field: #ffffff26;
+    --mh-search-border: #ffffff66;
+    --mh-search-text: #fff;
+    --mh-search-cta: #29394f;
+    --mh-search-cta-hover: #40536b;
+}
+
+/* Accommodation name search on Stays. */
+body.mh-stay-search .hero {
+    height: auto;
+}
+.mh-stay-search .mh-name-search {
+    position: relative;
+    z-index: 4;
+    display: flex;
+    align-items: flex-end;
+    gap: 12px;
+    margin: 12px clamp(12px, 2.5vw, 40px) 0;
+    padding: 13px 16px;
+    border: 1px solid var(--mh-search-border);
+    border-radius: 18px;
+    background: var(--mh-search-surface);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    color: var(--mh-search-text);
+}
+.mh-name-search-field {
+    position: relative;
+    flex: 1;
+    min-width: 0;
+}
+.mh-name-search-field label {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: .07em;
+}
+.mh-name-search-controls {
+    display: flex;
+    align-items: center;
+    min-height: 46px;
+    border: 1px solid var(--mh-search-border);
+    border-radius: 13px;
+    background: var(--mh-search-field);
+}
+.mh-name-search-controls:focus-within {
+    outline: 2px solid #f2f7fd;
+    outline-offset: 2px;
+}
+.mh-name-search-controls input[type="search"] {
+    flex: 1;
+    min-width: 0;
+    min-height: 44px;
+    padding: 8px 12px 8px 14px;
+    border: 0;
+    border-radius: inherit;
+    background: transparent;
+    color: #fff !important;
+    color-scheme: dark;
+    font-size: 15px;
+    outline: 0;
+}
+html body.mh-module-theme .mh-name-search-controls input::placeholder {
+    color: #fff !important;
+    opacity: 1;
+}
+.mh-name-search-controls .mh-name-search-toggle {
+    display: grid;
+    place-items: center;
+    min-width: 42px;
+    min-height: 44px;
+    border: 0;
+    border-radius: inherit;
+    background: transparent;
+    color: #fff;
+}
+.mh-name-search-toggle[hidden] {
+    display: none;
+}
+.mh-name-search-toggle::before {
+    content: "";
+    width: 6px;
+    height: 6px;
+    transform: translateY(-2px) rotate(45deg);
+    border: solid currentColor;
+    border-width: 0 1.5px 1.5px 0;
+}
+.mh-name-search-toggle[aria-expanded="true"]::before {
+    transform: translateY(2px) rotate(225deg);
+}
+.mh-name-search-toggle:hover {
+    background: #ffffff20;
+}
+.mh-name-search .mh-name-submit {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    flex-shrink: 0;
+    width: auto;
+    min-height: 46px;
+    margin: 0;
+    padding: 8px clamp(12px, 2vw, 24px);
+    font-size: 14px;
+}
+.mh-name-suggestions {
+    position: absolute;
+    inset: calc(100% + 5px) 0 auto;
+    max-height: min(320px, 48vh);
+    margin: 0;
+    padding: 5px;
+    overflow: auto;
+    list-style: none;
+    border: 1px solid #c8d5e1;
+    border-radius: 13px;
+    background: #fff;
+    box-shadow: 0 12px 26px #172f4d38;
+    overscroll-behavior: contain;
+}
+.mh-name-suggestions [role="option"] {
+    display: grid;
+    gap: 4px;
+    padding: 9px 14px;
+    border-radius: 12px;
+    color: #29394f;
+    cursor: pointer;
+    overflow-wrap: anywhere;
+}
+.mh-name-suggestions [role="option"]:is(:hover,[aria-selected="true"]) {
+    background: #e6edf5;
+}
+.mh-name-suggestions strong {
+    font-size: 14px;
+}
+.mh-name-suggestions small {
+    color: #4a5c70;
+    font-size: 12px;
+}
+@media (max-width: 480px) {
+    .mh-stay-search .mh-name-search {
+        gap: 8px;
+        padding: 10px;
+    }
+    .mh-name-search-controls input[type="search"] {
+        font-size: 14px;
+    }
+}
+
+/* The detail page's search uses the same glass treatment below its navigation. */
+@media screen {
+    html body.mh-module-theme.property-body .mh-property-search:has(.mh-detail-search) {
+        margin: 12px clamp(12px, 2.5vw, 40px) 0 !important;
+        padding: 0 !important;
+    }
+
+    html body.mh-module-theme.property-body .mh-property-search #detailSearchForm.mh-detail-search {
+        gap: 12px !important;
+        padding: 13px 16px !important;
+        border: 1px solid var(--mh-search-border) !important;
+        border-radius: 18px !important;
+        background: var(--mh-search-surface) !important;
+        backdrop-filter: blur(10px) !important;
+        -webkit-backdrop-filter: blur(10px) !important;
+    }
+
+    html body.mh-module-theme.property-body .mh-property-search #detailSearchForm.mh-detail-search > label {
+        gap: 6px !important;
+        color: var(--mh-search-text) !important;
+        font: 700 11px Inter, Arial, sans-serif !important;
+        letter-spacing: .07em !important;
+    }
+
+    html body.mh-module-theme.property-body .mh-property-search #detailSearchForm.mh-detail-search :is(.mh-custom-select-trigger,.select-trigger,#searchDateTrigger,select) {
+        height: 46px !important;
+        min-height: 46px !important;
+        padding: 0 14px !important;
+        border: 1px solid var(--mh-search-border) !important;
+        border-radius: 13px !important;
+        background: var(--mh-search-field) !important;
+        color: var(--mh-search-text) !important;
+        font: 400 15px Inter, Arial, sans-serif !important;
+        box-shadow: none !important;
+    }
+
+    html body.mh-module-theme.property-body .mh-property-search #detailSearchForm.mh-detail-search .stay-date-wrap {
+        height: 46px !important;
+    }
+
+    html body.mh-module-theme.property-body .mh-property-search #detailSearchForm.mh-detail-search > button[type="submit"] {
+        display: inline-flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+        gap: 6px;
+        height: 46px !important;
+        padding: 0 clamp(12px, 2vw, 24px) !important;
+        background: var(--mh-search-cta) !important;
+        color: var(--mh-search-text) !important;
+    }
+
+    html body.mh-module-theme.property-body .mh-property-search #detailSearchForm.mh-detail-search > button[type="submit"]:hover {
+        background: var(--mh-search-cta-hover) !important;
+    }
+
+    html body.mh-module-theme.property-body .mh-property-search #detailSearchForm.mh-detail-search :is(.mh-custom-select-trigger,.select-trigger,#searchDateTrigger,select,button[type="submit"]):focus-visible {
+        outline: 2px solid #f2f7fd !important;
+        outline-offset: 2px;
+    }
+}

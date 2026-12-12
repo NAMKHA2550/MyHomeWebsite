@@ -1,0 +1,16 @@
+/* Targeted adjustments to MyHome 6.3. Existing page layouts are preserved. */
+/* Register role choices: centre both labels in the buttons. */
+.registration-page .role-select label,.page .form-wrap .role-select label{min-width:0;display:block}
+.registration-page .role-select label span,.page .form-wrap .role-select label span{display:flex!important;align-items:center!important;justify-content:center!important;text-align:center!important;width:100%;min-height:44px;line-height:1.25;padding:9px 10px!important;box-sizing:border-box}
+/* Homepage category buttons: none selected by default, allow several active choices. */
+.search-panel .types .type{display:inline-flex;align-items:center;justify-content:center;gap:6px}
+.search-panel .types .type svg{flex:0 0 17px}
+/* Date-range endpoints are circles; interior dates remain range shading. */
+.range-days button.selected{width:38px!important;height:38px!important;min-width:38px!important;border-radius:50%!important;aspect-ratio:1!important;justify-self:center!important;align-self:center!important}
+/* Notification bell uses the existing topbar's white/transparent colour. */
+.account .home-owner-bell-wrap .owner-bell{display:inline-flex;align-items:center;justify-content:center;gap:6px;background:rgba(255,255,255,.16)!important;color:#fff!important;border:1px solid rgba(255,255,255,.36)!important;border-radius:999px!important}
+.account .home-owner-bell-wrap .owner-bell .mh-bell-icon{width:19px;height:19px;display:block;color:inherit}
+.owner-bell .mh-bell-icon{vertical-align:middle;display:inline-block}
+
+.stay-days button.selected{width:38px!important;height:38px!important;border-radius:50%!important;aspect-ratio:1!important;justify-self:center!important;align-self:center!important}
+.stay-days button.between{border-radius:8px!important}

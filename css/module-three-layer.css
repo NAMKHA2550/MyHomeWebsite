@@ -1,0 +1,28 @@
+/* Module-only visual layer. Existing grids, controls and scripts are retained. */
+@media screen {
+html body.mh-module-theme{background: url('../assets/approved-kinabalu-summit.png') center/cover fixed no-repeat!important;color:#29394F!important;font-family:Inter,Arial,sans-serif!important;min-height:100vh}
+html body.mh-module-theme :is(.shell,.property-main,.container,.page){background:rgba(218,232,246,.38)!important;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.55)!important;border-radius:24px!important;box-sizing:border-box;padding:clamp(14px,2vw,28px)!important;margin-bottom:24px!important}
+html body.mh-module-theme :is(.filters,.stay,.preview,.promo,.property-content>section,.stay-summary,.summary-reviews,.card,.stepper,.mh-progress){background:#f5f7fa!important;color:#29394F!important;border:1px solid #d6e0eb!important;border-radius:22px!important;box-shadow:0 6px 20px #142b4314!important}
+html body.mh-module-theme .property-content>section{padding:clamp(14px,2vw,24px)!important}
+html body.mh-module-theme :is(.property-facts,.mh-package-row,.space-card,.detail-review,.stat-box,.stay-box,.detail-box,.summary-property,.glass-details,.glass-total,.mh-stay-card,.reference-box){background:#eaf0f6!important;color:#29394F!important;border-color:#d6e0eb!important;border-radius:16px!important}
+html body.mh-module-theme :is(.card,.filters,.stay-info,.preview-body,.property-content,.stay-summary,.summary-reviews) :is(h1,h2,h3,h4,label,.label,.detail-label,.section-title,.section-description,.hint,.subtle,.muted,.detail-muted,.price-row,.stay-label,.stay-value,.price-title,.summary-price,.hotel-name,.hotel-info,.payment-heading,.payment-description,.success-title,.success-description,.glass-note,.mh-property-title){color:#29394F!important;text-shadow:none!important}
+html body.mh-module-theme :is(.card,.filters,.property-content,.stay-summary,.preview-body) :is(input:not([type=checkbox]):not([type=radio]):not([type=hidden]),select,textarea){background:#fff!important;color:#29394F!important;border-color:#bdccdc!important;border-radius:13px!important;color-scheme:light}
+html body.mh-module-theme :is(input,textarea)::placeholder{color:#65768a!important;opacity:1}
+html body.mh-module-theme :is(.btn-primary,.submit,.summary-cta,.pay-btn,.pay-button,.dark-button,.select-room,.detail-link){background:#29394F!important;color:#fff!important;border-radius:999px!important;border-color:#29394F!important}
+html body.mh-module-theme :is(.property-nav,.mh-unified-header){background:#29394F!important;color:#fff!important;border-radius:22px!important;border-color:#ffffff55!important}
+html body.mh-module-theme .hero{background:transparent!important}
+html body.mh-module-theme :is(.hero-title,.property-title,.mh-page-heading,.heading){color:#fff!important;text-shadow:0 1px 5px #29394F}
+html body.mh-module-theme :is(.hero-title,.property-title,.mh-page-heading,.heading) :is(h1,h2,p,.eyebrow,.subtitle,.rating-link){color:#fff!important}
+html body.mh-module-theme :is(.stepper,.mh-progress) .step{color:#29394F!important}
+html body.mh-module-theme :is(.stepper,.mh-progress) .step:is(.active,.current) {color:#29394F!important}
+html body.mh-module-theme .method{background:#fff!important;color:#29394F!important;border-radius:16px!important;border-color:#c6d4e2!important}
+html body.mh-module-theme .method:is(.selected,.active,:has(input:checked)){background:#e0eaf5!important;border-color:#29394F!important}
+html body.mh-module-theme .mh-confirm-card,html body.mh-module-theme .modal-box,html body.mh-module-theme .modal-content{background:#f5f7fa!important;color:#29394F!important;border-radius:22px!important}
+html body.mh-module-theme .stay-image{border-radius:16px!important}
+html body.mh-module-theme .property-footer{background:#f5f7fa!important;color:#29394F!important;border-radius:22px!important}
+/* Shared account shell is already themed; only module-specific surfaces. */
+html body.account-body .account-page :is(.ac-form .panel,.ac-card,.mh-growth .panel,.mh-impact-card,.mh-recommendation,.mh-view-card,.room-editor,.customer-panel:has(.customer-row)){background:#f5f7fa!important;color:#29394F!important;border-radius:22px!important;border-color:#d6e0eb!important}
+html body.account-body .account-page :is(.ac-form .panel,.mh-growth .panel,.mh-view-card) :is(label,h2,h3,.muted,.mh-view-label,.mh-view-value){color:#29394F!important}
+html body.account-body .account-page :is(.room-table-scroll,.mh-summary-track,.mh-impact-card,.mh-view-field){border-radius:16px!important}
+@media(max-width:600px){html body.mh-module-theme :is(.shell,.property-main,.container,.page){padding:12px!important;border-radius:16px!important}}
+}

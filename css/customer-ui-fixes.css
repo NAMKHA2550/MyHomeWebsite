@@ -1,0 +1,30 @@
+/* Customer compare: consistent selection cards and exactly two columns in results */
+body.account-body .compare-shell{max-width:1100px}
+body.account-body .compare-heading{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+body.account-body .compare-heading h2{margin:0 0 8px}
+body.account-body .compare-count{background:#edf2f8;color:#233d60;border-radius:22px;padding:8px 13px;font-size:13px;font-weight:700}
+body.account-body .compare-choice-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:20px 0}
+body.account-body .compare-choice{display:flex;gap:14px;align-items:flex-start;min-width:0;border:1px solid #dce2eb;border-radius:14px;padding:18px;background:white;cursor:pointer;box-sizing:border-box;transition:border-color .15s,background .15s}
+body.account-body .compare-choice.is-selected{border-color:#d57d53;background:#fff9f4;box-shadow:0 0 0 1px #d57d53}
+body.account-body .compare-choice input{flex:none;margin:3px 0 0;width:18px;height:18px;accent-color:#233d60}
+body.account-body .compare-choice-body{display:flex;flex-direction:column;gap:7px;min-width:0;overflow-wrap:anywhere}
+body.account-body .compare-choice-body strong{font-size:15px;color:#29394F}
+body.account-body .compare-choice-body small{font-size:12px;color:#718096}
+body.account-body .compare-choice-body span{font-size:13px;color:#314765}
+body.account-body .compare-footer{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+body.account-body .compare-footer button:disabled{opacity:.5;cursor:not-allowed}
+body.account-body .compare-table-wrap{overflow-x:auto}
+body.account-body .compare-table{width:100%;border-collapse:collapse;table-layout:fixed}
+body.account-body .compare-table th,body.account-body .compare-table td{padding:15px;border-bottom:1px solid #e6eaf0;text-align:left;overflow-wrap:anywhere}
+body.account-body .compare-table thead th{background:#f3f5f8;color:#29394F}
+body.account-body .compare-table tbody th{width:25%;color:#52617a}
+/* Use the same owner switch component in customer settings */
+body.account-body .customer-settings-pane .owner-switch-row{display:grid;grid-template-columns:minmax(0,1fr) 54px;align-items:center;gap:18px;padding:15px 0;border-bottom:1px solid #e8ebef}
+body.account-body .customer-settings-pane .owner-switch{position:relative;width:48px;height:27px;display:inline-block}
+body.account-body .customer-settings-pane .owner-switch input{position:absolute;opacity:0;width:100%;height:100%;margin:0;z-index:1;cursor:pointer}
+body.account-body .customer-settings-pane .owner-switch-track{position:absolute;inset:0;border-radius:20px;background:#c8d1dd;transition:background .2s}
+body.account-body .customer-settings-pane .owner-switch-track:before{content:'';position:absolute;left:3px;top:3px;width:21px;height:21px;border-radius:50%;background:#fff;transition:transform .2s;box-shadow:0 1px 4px #0002}
+body.account-body .customer-settings-pane .owner-switch input:checked+.owner-switch-track{background:#233d60}
+body.account-body .customer-settings-pane .owner-switch input:checked+.owner-switch-track:before{transform:translateX(21px)}
+body.account-body .customer-settings-pane .owner-switch input:focus-visible+.owner-switch-track{outline:3px solid #d57d53;outline-offset:3px}
+@media(max-width:680px){body.account-body .compare-choice-grid{grid-template-columns:1fr}}

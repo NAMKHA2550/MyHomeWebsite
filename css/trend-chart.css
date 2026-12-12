@@ -1,0 +1,10 @@
+.mh-trend-scroll {
+    max-width: 100%;
+    overflow-x: auto;
+}
+.mh-trend-canvas {
+    display: block;
+    width: 100%;
+    min-width: 580px;
+    height: 280px;
+}
