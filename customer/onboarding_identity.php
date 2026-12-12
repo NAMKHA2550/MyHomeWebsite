@@ -1,0 +1,3 @@
+<?php require_once '../includes/auth.php';require_once '../includes/layout.php';$u=user('customer');begin_page('One more thing','customer',$u);?>
+<div class="panel"><span class="section-kicker">STEP 2 OF 2 · OPTIONAL</span><h2>Would you like to verify your identity?</h2><p class="muted">You can upload your IC front and back now, or skip this step and do it later from your profile. Your account remains usable if you skip.</p><div class="tags"><a class="button" href="identity.php?setup=1">Verify my identity →</a><a class="button secondary" href="dashboard.php">Skip for now →</a></div><p class="note" style="margin-top:22px">Identity documents contain sensitive personal data. For project testing, please use sample documents only.</p></div>
+<?php end_page(); ?>
