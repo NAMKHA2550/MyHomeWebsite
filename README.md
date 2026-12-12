@@ -266,7 +266,7 @@ The system supports three main user roles: Guest, Home Owner and Administrator.
 |---|---|---|---|---|
 | Guest | Sakuya | sfujinaga40@gmail.com | fujinaga1118 |Search accommodations, make reservations, manage bookings, submit reviews and save favourites. |
 | Home Owner | Sion | sion52120@gmail.com | Sion_wish511 | Manage accommodations, reservations, promotions, sales performance and guest feedback. |
-| Administrator | administrator | admin@example.com | Admin111~ | Review verification submissions and manage approvals. |
+| Administrator | Admin1 | admin@example.com | Admin111~ | Review verification submissions and manage approvals. |
 
 These are demonstration roles. The available accounts depend on the SQL data imported, and any demo credentials should be shared separately. Use the **Admin** link on the login page for the administrator account.
 
