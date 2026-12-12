@@ -1,0 +1,17 @@
+/* Approved MyHome discount design: minimal overlay, no structural redesign. */
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:wght@700;800;900&display=swap');
+.mh-approved-sale-badge{position:absolute;right:12px;top:12px;z-index:4;display:inline-block;background:#FF0000;color:#fff;padding:9px 14px;border-radius:10px;font-family:'Fraunces',Georgia,serif;font-weight:700;font-size:20px;line-height:1.15;box-shadow:0 4px 14px rgba(0,0,0,.24);max-width:calc(100% - 30px)}
+.offer-large .pill{background:#FF0000;color:#fff;border:0;font-family:'Fraunces',Georgia,serif;font-weight:700;letter-spacing:.02em}
+.offer-large h3 .serif{font-family:'Fraunces',Georgia,serif;font-weight:700;font-style:normal;color:#FF0000}
+.offer-mini:last-child h3{font-family:'Fraunces',Georgia,serif;font-weight:700}
+#promoHeadline{font-family:'Fraunces',Georgia,serif;font-weight:700}
+@media(max-width:600px){.mh-approved-sale-badge{font-size:16px;padding:7px 10px}}
+
+/* Final approved sale colours; preserve card geometry */
+.mh-approved-sale-badge,.mh-sale-tag,.mh-applied-badge{background:#FFE4E8!important;color:#FF0C14!important;font-family:'Fraunces',Georgia,serif!important;font-weight:700!important;border-radius:10px!important;box-shadow:none!important}
+.mh-sale-pricing{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;margin-top:7px}
+.mh-sale-pricing .mh-now{font-family:'Fraunces',Georgia,serif;font-weight:700;color:#FF0C14;font-size:20px}
+.mh-sale-pricing del{color:#77808b;font-size:13px}
+.mh-sale-expiry{font-size:12px;color:#a12c3b;margin-top:4px}
+.mh-event-banner{border:1px solid #ffd2da;background:#fff5f6;border-radius:20px;padding:20px 24px;margin-top:18px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.mh-event-banner strong{font-family:'Fraunces',Georgia,serif;color:#FF0C14;font-size:27px}.mh-event-banner small{display:block;color:#6d4650;margin-top:5px}

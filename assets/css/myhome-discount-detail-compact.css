@@ -1,0 +1,14 @@
+/* Compact discount UI: keeps the approved MyHome detail layout. */
+body.property-body .property-hero{position:relative}
+body.property-body .mh-detail-sale-badge{position:absolute;top:12px;right:12px;z-index:5;max-width:calc(100% - 95px);padding:7px 10px;border-radius:9px;background:#ffe1e7;color:#d30a22;font-size:clamp(10px,1vw,13px);font-weight:800;line-height:1.2;text-align:center;overflow-wrap:anywhere}
+body.property-body .mh-package-offer{min-width:0;overflow-wrap:anywhere}
+body.property-body .mh-room-sale-pill,body.property-body .mh-summary-sale-pill{display:inline-block;max-width:100%;padding:4px 7px;border-radius:7px;background:#ffe1e7;color:#d30a22;font-size:10px;font-weight:800;line-height:1.2}
+body.property-body .mh-room-sale-pill{margin-bottom:7px}
+body.property-body .mh-package-bottom{min-width:0;flex-wrap:wrap;gap:5px}
+body.property-body .mh-room-price-stack{display:inline-flex;flex-direction:column;min-width:0;gap:2px}
+body.property-body .mh-room-price-stack del{font-size:11px;color:#858585;font-weight:500}
+body.property-body .mh-room-price-stack .mh-room-discounted,body.property-body .summary-price.mh-discount-price strong{color:#d30a22!important}
+body.property-body .stay-summary{min-width:0}
+body.property-body .mh-summary-sale-pill{margin:4px 0}
+body.property-body .discount-note{font-size:11px;overflow-wrap:anywhere}
+@media(max-width:650px){body.property-body .mh-detail-sale-badge{top:9px;right:9px;padding:5px 7px;font-size:10px}body.property-body .mh-package-bottom{align-items:flex-start}}

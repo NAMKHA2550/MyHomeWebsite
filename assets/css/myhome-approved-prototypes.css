@@ -1,0 +1,56 @@
+/* Approved MyHome prototypes: split authentication and compact search */
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap');
+body:has(.page .form-wrap){font-family:Inter,Arial,sans-serif!important;background:linear-gradient(90deg,rgba(10,15,28,.27),rgba(10,15,28,.12)),url('../sunset-auth.jpg') center/cover fixed!important;color:#fff!important}
+body:has(.page .form-wrap) .header{background:transparent!important;border:0!important;display:grid!important;grid-template-columns:1fr auto 1fr!important;align-items:center!important;height:76px!important;padding:12px clamp(18px,4vw,65px)!important}
+body:has(.page .form-wrap) .header .brand{font:700 24px Fraunces,Georgia,serif!important;justify-self:start!important;color:#fff!important}
+body:has(.page .form-wrap) .header .nav{display:flex!important;justify-self:center!important;margin:0!important;gap:5px!important;padding:6px!important;border:1px solid #ffffff60!important;border-radius:999px!important;background:#ffffff2c!important;backdrop-filter:blur(12px)!important}
+body:has(.page .form-wrap) .header .nav a{font:500 12px Inter,Arial,sans-serif!important;padding:10px 14px!important;color:#fff!important;white-space:nowrap!important}
+body:has(.page .form-wrap) .page{display:grid!important;grid-template-columns:minmax(0,1fr) minmax(390px,485px)!important;gap:clamp(30px,7vw,110px)!important;max-width:1440px!important;min-height:calc(100vh - 76px)!important;margin:0 auto!important;padding:24px clamp(22px,4vw,65px) 48px!important;align-items:center!important}
+body:has(.page .form-wrap) .page .photo{grid-column:1!important;grid-row:1!important;position:relative!important;min-height:450px!important;height:100%!important;top:auto!important;overflow:visible!important;background:none!important;border:0!important;border-radius:0!important;box-shadow:none!important}
+body:has(.page .form-wrap) .page .photo::after{display:none!important}
+body:has(.page .form-wrap) .page .photo-copy{position:absolute!important;left:0!important;right:0!important;top:50%!important;bottom:auto!important;transform:translateY(-35%)!important;padding:0!important;margin:0!important;border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important;backdrop-filter:none!important;text-align:left!important}
+body:has(.page .form-wrap) .page .photo-copy::before{content:'JOIN MYHOME'!important;display:block!important;font:800 12px Inter,Arial,sans-serif!important;letter-spacing:3px!important;margin-bottom:16px!important}
+body:has(.page .form-wrap) .page .photo-copy h1{font:italic 700 clamp(42px,5vw,72px)/1.07 Fraunces,Georgia,serif!important;text-shadow:0 3px 14px #0a0f1c77!important;letter-spacing:-1px!important;margin:0 0 22px!important}
+body:has(.page .form-wrap) .page .photo-copy p{font:600 16px Inter,Arial,sans-serif!important;color:#fff!important;text-shadow:0 2px 10px #0a0f1caa!important}
+body:has(.page .form-wrap) .page .form-wrap{grid-column:2!important;grid-row:1!important;justify-self:end!important;max-width:485px!important;width:100%!important;margin:0!important;padding:29px 30px!important;background:#ffffff30!important;border:1px solid #ffffff70!important;border-radius:28px!important;box-shadow:0 18px 55px #0a0f1c30!important;backdrop-filter:blur(22px)!important;-webkit-backdrop-filter:blur(22px)!important}
+body:has(.page .form-wrap) .form-wrap .eyebrow{color:#fff!important;font:800 11px Inter,Arial,sans-serif!important;letter-spacing:2px!important;margin-bottom:10px!important}
+body:has(.page .form-wrap) .form-wrap h2{font:700 30px/1.15 Fraunces,Georgia,serif!important;color:#fff!important;margin:0 0 8px!important}
+body:has(.page .form-wrap) .form-wrap h2 em{font-family:Fraunces,Georgia,serif!important}
+body:has(.page .form-wrap) .form-wrap .subtitle{font:400 12px/1.55 Inter,Arial,sans-serif!important;color:#fff!important;margin:0 0 18px!important}
+body:has(.page .form-wrap) .form-wrap .field{margin-bottom:14px!important}
+body:has(.page .form-wrap) .form-wrap .field label{font:700 11px Inter,Arial,sans-serif!important;color:#fff!important;margin-bottom:7px!important}
+body:has(.page .form-wrap) .form-wrap .field input:not([type=file]),body:has(.page .form-wrap) .form-wrap .field select,body:has(.page .form-wrap) .form-wrap .date-trigger,body:has(.page .form-wrap) .form-wrap .avatar-control{height:45px!important;min-height:45px!important;border-radius:16px!important;background:#ffffff25!important;border:1px solid #ffffff70!important;color:#fff!important;font:400 12px Inter,Arial,sans-serif!important}
+body:has(.page .form-wrap) .form-wrap .field input::placeholder{color:#ffffffbb!important}
+body:has(.page .form-wrap) .form-wrap .fields{gap:0 12px!important}
+body:has(.page .form-wrap) .form-wrap .role-select{gap:9px!important;margin:16px 0 20px!important}
+body:has(.page .form-wrap) .form-wrap .role-select span{border-radius:999px!important;border:1px solid #ffffffaa!important;background:#ffffff24!important;color:#fff!important;font:700 12px Inter,Arial,sans-serif!important;padding:12px 8px!important}
+body:has(.page .form-wrap) .form-wrap .role-select input:checked+span{background:#fff!important;color:#29394F!important}
+body:has(.page .form-wrap) .form-wrap .btn{border-radius:999px!important;background:#fff!important;color:#29394F!important;font:800 13px Inter,Arial,sans-serif!important;padding:15px!important;margin-top:16px!important}
+body:has(.page .form-wrap) .form-wrap .bottom,body:has(.page .form-wrap) .form-wrap .bottom a,body:has(.page .form-wrap) .form-wrap .roles a{color:#fff!important;font-size:12px!important}
+body:has(.page .form-wrap) .form-wrap .roles a{border:1px solid #ffffffa0!important;border-radius:999px!important;padding:11px!important}
+body:has(.page .form-wrap) .form-wrap .divider{color:#fff!important}
+body:has(.page .form-wrap) .form-wrap .forgot-link{color:#fff!important}
+body:has(.page .form-wrap) .form-wrap .mh-rounded-trigger,body:has(.page .form-wrap) .form-wrap .mh-select-trigger{border-radius:16px!important;height:45px!important;min-height:45px!important;background:#ffffff25!important;color:#fff!important;border:1px solid #ffffff70!important;font:400 12px Inter,Arial,sans-serif!important}
+body:has(.page .form-wrap) .form-wrap .mh-rounded-menu,body:has(.page .form-wrap) .form-wrap .mh-select-menu{border-radius:20px!important;background:#fff!important;color:#29394F!important}
+body:has(.page .form-wrap) .form-wrap .mh-rounded-option:hover,body:has(.page .form-wrap) .form-wrap .mh-select-option:hover{background:#eee!important}
+body:has(.page .form-wrap) .form-wrap .password-rules{display:none!important}
+body:has(.page .form-wrap) .form-wrap .avatar-control{cursor:pointer!important}
+body:has(.page .form-wrap) .form-wrap .camera-upload{display:flex!important;align-items:center!important;justify-content:center!important}
+body.results-body{font-family:Inter,Arial,sans-serif!important;color:#29394F!important}
+body.results-body .results-header{background-position:center!important;min-height:148px!important}
+body.results-body .results-brand{display:flex!important}
+body.results-body .results-main-nav{font-size:12px!important}
+body.results-body .results-sidebar .search-side-brand,body.results-body .results-sidebar .back-link{display:none!important}
+body.results-body .results-sidebar form>h2:first-child{margin-top:0!important}
+body.results-body .results-layout{padding:30px clamp(20px,2.5vw,44px)!important;gap:24px!important}
+body.results-body .result-card{border-radius:24px!important;border-color:#e2e2e2!important}
+body.results-body .result-card:hover,body.results-body .result-card.selected{border-color:#29394F!important}
+body.results-body .result-save{top:9px!important;right:9px!important}
+body.results-body .heart-button{display:grid!important;place-items:center!important;padding:0!important;border-radius:50%!important;background:#fff!important;color:#29394F!important}
+body.results-body .heart-button svg{display:block!important;margin:auto!important}
+body.results-body .stay-preview-close{display:grid!important;place-items:center!important;border-radius:50%!important;background:#fff!important;color:#29394F!important;border:1px solid #ddd!important}
+body.results-body .results-sidebar,body.results-body .stay-preview{border-radius:25px!important}
+body.results-body .result-cta{display:none!important}
+body.results-body .result-card h2,body.results-body .stay-preview h2,body.results-body .results-sunset-title h1{font-family:Fraunces,Georgia,serif!important}
+body.results-body .results-advert{border-radius:24px!important}
+@media(max-width:800px){body:has(.page .form-wrap) .header{display:flex!important;flex-wrap:wrap!important;justify-content:center!important;height:auto!important;gap:10px!important}body:has(.page .form-wrap) .page{display:flex!important;flex-direction:column!important;gap:10px!important;padding:20px 16px 40px!important}body:has(.page .form-wrap) .page .photo{width:100%!important;height:180px!important;min-height:180px!important}body:has(.page .form-wrap) .page .photo-copy{top:50%!important}body:has(.page .form-wrap) .page .photo-copy h1{font-size:37px!important}body:has(.page .form-wrap) .page .form-wrap{max-width:600px!important;align-self:center!important;padding:24px 20px!important}}
