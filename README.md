@@ -51,9 +51,9 @@ This README explains how to run MyHome locally and test its main workflows.
 
 | Team Member | Student ID |
 |---|---|
-| Liau Li Jia | To be updated |
-| Lim Suk Yi | To be updated |
-| Tammy Hsu Tian Ru | To be updated |
+| Liau Li Jia | 25SMD04821 |
+| Lim Suk Yi | 25SMD05847 |
+| Tammy Hsu Tian Ru | 25SMD06428 |
 
 ### System Modules
 
